@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/mlro-strategien-fuer-deutsche-finanzdienstleister-ceo-leitfaden-2025"
 excerpt: ""
-crawled_at: "2026-11-28T10:06:05.392248"
+crawled_at: "2026-11-29T10:07:32.241953"
 ---
 
 # MLRO-Strategien für deutsche Finanzdienstleister: CEO-Leitfaden 2025
