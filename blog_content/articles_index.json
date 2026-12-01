@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-30T11:26:39.191749",
-  "total_articles": 145,
+  "generated": "2026-12-01T19:03:28.820021",
+  "total_articles": 146,
   "articles": [
     {
       "filename": "21-jahriger-sohn-von-clanchef-abou-chaker-ersteigert-villen-fur-uber-7-millionen-euro.md",
@@ -111,6 +111,16 @@
       "excerpt": "# AMLA-Sanktions-RTS: Was Verbände der EU zurückgemeldet haben – und was das für Ihren Betrieb bedeutet\n\n**Autor:**   \n**Datum:**   \n**URL:** https://www.kerberos-compliance.com/wissen/blog/amla-sankt...",
       "raw_url": "https://raw.githubusercontent.com/obenning/blog-crawler/main/blog_content/amla-sanktions-rts-was-verbaende-der-eu-zurueckgemeldet-haben-und-was-das-fuer-ihren-betrieb-bedeute.md",
       "word_count": 1204
+    },
+    {
+      "filename": "amla-wer-ab-2028-direkt-beaufsichtigt-wird-und-was-alle-anderen-verpflichteten-jetzt-vorbereiten-sol.md",
+      "title": "AMLA: Wer ab 2028 direkt beaufsichtigt wird – und was alle anderen Verpflichteten jetzt vorbereiten sollten",
+      "author": "",
+      "date": "",
+      "url": "https://www.kerberos-compliance.com/wissen/blog/amla-wer-ab-2028-direkt-beaufsichtigt-wird-und-was-alle-anderen-verpflichteten-jetzt-vorbereiten-sollten",
+      "excerpt": "# AMLA: Wer ab 2028 direkt beaufsichtigt wird – und was alle anderen Verpflichteten jetzt vorbereiten sollten\n\n**Autor:**   \n**Datum:**   \n**URL:** https://www.kerberos-compliance.com/wissen/blog/amla...",
+      "raw_url": "https://raw.githubusercontent.com/obenning/blog-crawler/main/blog_content/amla-wer-ab-2028-direkt-beaufsichtigt-wird-und-was-alle-anderen-verpflichteten-jetzt-vorbereiten-sol.md",
+      "word_count": 1291
     },
     {
       "filename": "amlr-ab-2027-welche-geldwaesche-pflichten-kraftfahrzeughaendler-treffen.md",
@@ -260,7 +270,7 @@
       "url": "https://www.kerberos-compliance.com/wissen/blog/compliance-fort-bildungsangebote-fuer-2025",
       "excerpt": "# Compliance (Fort-)Bildungsangebote für 2025\n\n**Autor:**   \n**Datum:**   \n**URL:** https://www.kerberos-compliance.com/wissen/blog/compliance-fort-bildungsangebote-fuer-2025\n\n---\n\nImmobilienmakler, K...",
       "raw_url": "https://raw.githubusercontent.com/obenning/blog-crawler/main/blog_content/compliance-fort-bildungsangebote-fuer-2025.md",
-      "word_count": 572
+      "word_count": 527
     },
     {
       "filename": "das-eu-aml-paket-neue-herausforderungen-fuer-die-geldwaeschepraevention.md",
@@ -560,7 +570,7 @@
       "url": "https://www.kerberos-compliance.com/wissen/blog/fiu-jahresbericht-es-gibt-sie-noch-die-guten-nachrichten-oder",
       "excerpt": "# FIU Jahresbericht 2023: Es gibt sie noch, die guten Nachrichten – oder?\n\n**Autor:**   \n**Datum:**   \n**URL:** https://www.kerberos-compliance.com/wissen/blog/fiu-jahresbericht-es-gibt-sie-noch-die-g...",
       "raw_url": "https://raw.githubusercontent.com/obenning/blog-crawler/main/blog_content/fiu-jahresbericht-es-gibt-sie-noch-die-guten-nachrichten-oder.md",
-      "word_count": 1325
+      "word_count": 1280
     },
     {
       "filename": "folgen-des-ampel-aus-fuer-die-geldwaeschebekaempfung.md",
@@ -610,7 +620,7 @@
       "url": "https://www.kerberos-compliance.com/wissen/blog/geldwaesche-im-deutschen-immobiliensektor-bleibt-milliardenproblem",
       "excerpt": "# Geldwäsche im deutschen Immobiliensektor bleibt Milliardenproblem\n\n**Autor:**   \n**Datum:**   \n**URL:** https://www.kerberos-compliance.com/wissen/blog/geldwaesche-im-deutschen-immobiliensektor-blei...",
       "raw_url": "https://raw.githubusercontent.com/obenning/blog-crawler/main/blog_content/geldwaesche-im-deutschen-immobiliensektor-bleibt-milliardenproblem.md",
-      "word_count": 1271
+      "word_count": 1226
     },
     {
       "filename": "geldwaesche-im-immobiliensektor-was-makler-jetzt-wissen-muessen.md",
@@ -820,7 +830,7 @@
       "url": "https://www.kerberos-compliance.com/wissen/blog/immobiliensektor-behrdenprfungen-und-kundensorgfaltspflichten-richtig-meistern",
       "excerpt": "# Immobiliensektor: Behördenprüfungen und Kundensorgfaltspflichten richtig meistern\n\n**Autor:**   \n**Datum:**   \n**URL:** https://www.kerberos-compliance.com/wissen/blog/immobiliensektor-behrdenprfung...",
       "raw_url": "https://raw.githubusercontent.com/obenning/blog-crawler/main/blog_content/immobiliensektor-behrdenprfungen-und-kundensorgfaltspflichten-richtig-meistern.md",
-      "word_count": 1136
+      "word_count": 1091
     },
     {
       "filename": "interview-die-moderne-rolle-des-geldwschebeauftragten.md",
