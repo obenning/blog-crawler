@@ -1,8 +1,8 @@
 # 📚 Kerberos Compliance Blog - Alle Artikel
 
-**Generiert:** 01.12.2026 19:03
+**Generiert:** 03.12.2026 00:15
 **Anzahl Artikel:** 147
-**Gesamtwortanzahl:** 129,859
+**Gesamtwortanzahl:** 129,672
 
 ---
 
@@ -342,7 +342,7 @@ Die drei Tage können nur abgekürzt werden, wenn eine Staatsanwaltschaft oder d
 
 # Blog Content Archive
 
-Automatisch gecrawlt am: 2026-12-01 19:03:28
+Automatisch gecrawlt am: 2026-12-03 00:15:14
 
 **Statistik:**
 - Gesamt Artikel: 143
@@ -1305,7 +1305,7 @@ Frank Lässig Senior AML Compliance Manager
 
 **Autor:**   
 **Datum:**   
-**Wortanzahl:** 1,291  
+**Wortanzahl:** 1,304  
 **Original:** https://www.kerberos-compliance.com/wissen/blog/amla-wer-ab-2028-direkt-beaufsichtigt-wird-und-was-alle-anderen-verpflichteten-jetzt-vorbereiten-sollten  
 
 ---
@@ -1324,13 +1324,13 @@ Ab 2028 übernimmt die Europäische Anti-Geldwäsche-Behörde AMLA mit Sitz in F
 
 ## Wer wird von der AMLA direkt beaufsichtigt?
 
-Direkt beaufsichtigt wird im Regelfall nur, wer drei Hürden nimmt. Sie betreffen ausschließlich Kredit- und Finanzinstitute sowie Gruppen. Kanzleien, Steuerberater, Makler oder Güterhändler gehören nicht dazu.
+Direkt beaufsichtigt wird im Regelfall nur, wer drei Hürden nimmt. Sie betreffen ausschließlich Kredit- und Finanzinstitute sowie deren Gruppen. Kanzleien, Steuerberater, Makler oder Güterhändler gehören nicht dazu.
 
 Die erste Hürde ist die Zahl der Mitgliedstaaten: Das Institut muss in mindestens sechs Mitgliedstaaten tätig sein ( [Art. 12 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#012.001) ). Wer das nicht erfüllt, bleibt bei der BaFin.
 
 Die zweite Hürde klärt, was als Tätigkeit in einem Mitgliedstaat zählt. Das konkretisiert ein technischer Regulierungsstandard (RTS) nach [Art. 12 Abs. 7 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#012.007) . Der Entwurf verlangt bei Dienstleistungen ohne Niederlassung je Staat mehr als 20.000 dort ansässige Kunden oder mehr als 50 Mio. € Transaktionsvolumen dieser Kunden im Vorjahr.
 
-Die dritte Hürde ist das Restrisiko, also das Risiko, das nach Abzug der Wirkung Ihrer Kontrollen übrig bleibt. Die AMLA muss es als hoch einstufen ( [Art. 13 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#013.001) ), nach dem Entwurf bei einem Score ab 3,25 auf einer Skala von 1 bis 4, bei Gruppen gruppenweit ( [Art. 12 Abs. 3 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#012.003) ). Ein hohes inhärentes Risiko allein genügt daher nicht, denn beim Restrisiko wirkt auch die Qualität Ihrer Kontrollen mit ( [Art. 12 Abs. 6 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#012.006) ). Wer alle drei Haken setzen kann, kann zum Kreis der Kandidaten gehören.
+Die dritte Hürde ist das Restrisiko, also das Risiko, das nach Abzug der Wirkung Ihrer Kontrollen übrig bleibt. Die AMLA muss es als hoch einstufen ( [Art. 13 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#013.001) ). Nach dem RTS-Entwurf ist das ab einem Score von 3,25 auf einer Skala von 1 bis 4 der Fall. Bei Gruppen wird das Restrisiko für die gesamte Gruppe bewertet ( [Art. 12 Abs. 3 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#012.003) ). Ein hohes inhärentes Risiko allein genügt daher nicht, denn beim Restrisiko wirkt auch die Qualität Ihrer Kontrollen mit ( [Art. 12 Abs. 6 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#012.006) ). Wer alle drei Haken setzen kann, kann zum Kreis der Kandidaten gehören.
 
 Im ersten Zyklus gilt eine Höchstzahl von 40 Instituten ( [Art. 106 Abs. 2 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#106.002) ). Der Zeitplan beginnt mit der Datenerhebung: Wer als vorläufig geeignetes Institut bis zum 31. März 2027 zur zweiten Datenerhebung (Stichtag 31. Dezember 2026) angeschrieben wird, steht damit bereits auf dem Radar der AMLA. Bis zum 1. Juli 2027 leitet die AMLA die Auswahl ein und schließt sie binnen sechs Monaten ab. Sechs Monate nach Veröffentlichung der Liste beginnt die direkte Aufsicht, rechnerisch also spätestens Mitte 2028. Danach wird alle drei Jahre neu bewertet: Ein Institut kann dann aus der direkten Aufsicht herausfallen, ein anderes nachrücken ( [Art. 13 Abs. 4 und 6 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#013.004) ).
 
@@ -1338,7 +1338,7 @@ Im ersten Zyklus gilt eine Höchstzahl von 40 Instituten ( [Art. 106 Abs. 2 AMLA
 
 Bei direkt beaufsichtigten Instituten darf die AMLA Informationen anfordern, vor Ort prüfen und Maßnahmen verhängen. Dazu bildet sie für jedes ausgewählte Institut ein gemeinsames Aufsichtsteam, das sich aus eigenen Mitarbeitenden und Mitarbeitenden der BaFin zusammensetzt und von der AMLA koordiniert wird ( [Art. 16 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#016.001) ). Angeforderte Informationen müssen dabei unverzüglich, eindeutig, zutreffend und vollständig vorliegen ( [Art. 17 Abs. 2 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#017.002) ). Vor Ort prüft die AMLA nach Unterrichtung der BaFin, im Einzelfall auch ohne Vorankündigung ( [Art. 19 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#019.001) ).
 
-Bei schwerwiegenden, wiederholten oder systematischen Verstößen gegen Sorgfalts-, gruppenweite oder Meldepflichten in mindestens zwei Mitgliedstaaten kann der Grundbetrag der Geldbuße mindestens 500.000 €, höchstens 2 Mio. € oder 1 % des Jahresumsatzes betragen, je nachdem, welcher Wert höher ist. Bei großen Instituten ist deshalb meist der Umsatzanteil maßgeblich ( [Art. 22 Abs. 3 lit. a AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#022.003) ). Das sind erhebliche Summen: Nach Zu- und Abschlägen darf die Buße 10 % des jährlichen Gesamtumsatzes nicht übersteigen ( [Art. 22 Abs. 6 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#022.006) ). Außerdem macht die AMLA Beschlüsse über Geldbußen, Zwangsgelder und bestimmte Aufsichtsmaßnahmen grundsätzlich bekannt ( [Art. 25 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#025.001) ).
+Bei schwerwiegenden, wiederholten oder systematischen Verstößen gegen Sorgfalts-, gruppenweite oder Meldepflichten in mindestens zwei Mitgliedstaaten kann der Grundbetrag der Geldbuße mindestens 500.000 €, höchstens 2 Mio. € oder 1 % des Jahresumsatzes betragen, je nachdem, welcher Wert höher ist. Bei großen Instituten ist deshalb meist der Umsatzanteil maßgeblich ( [Art. 22 Abs. 3 lit. a AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#022.003) ). Das sind erhebliche Summen: Nach Zu- und Abschlägen darf die Buße 10 % des jährlichen Gesamtumsatzes nicht übersteigen ( [Art. 22 Abs. 6 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#022.006) ). Außerdem kann die AMLA Beschlüsse über Geldbußen, Zwangsgelder und bestimmte Aufsichtsmaßnahmen grundsätzlich bekannt machen ( [Art. 25 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#025.001) ).
 
 ## Was ändert sich für Verpflichtete ohne direkte AMLA-Aufsicht?
 
@@ -1364,7 +1364,7 @@ Bereiten Sie sich vor, indem Sie Ihre Daten auswertbar machen, Risikobewertung u
 - Compliance-Funktion stärken: Der Compliance-Manager muss Mitglied des Leitungsorgans sein und für ausreichende Ressourcen sorgen ( [Art. 11 Abs. 1 AMLR](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#011.001) ). Eine Benennung unterhalb der Leitungsebene genügt dafür vermutlich nicht. Der Geldwäschebeauftragte (MLRO) braucht eine ausreichend hohe hierarchische Stellung ( [Art. 11 Abs. 2 AMLR](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#011.002) ).
 - Auskunftsfähig sein: Unterlagen müssen Sie unverzüglich und vollständig vorlegen können ( [Art. 17 Abs. 2 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#017.002) ).
 
-## Fazit
+### Fazit
 
 Die direkte AMLA-Aufsicht trifft nur wenige Institute. Die einheitliche Methode, die Leitlinien und der Datenhunger der Aufseher betreffen dagegen fast alle Verpflichteten. Wer seine Daten, seine Risikobewertung und seine Compliance-Funktion jetzt sortiert, ist auf beide Aufsichtswege deutlich besser vorbereitet. Sprechen Sie uns an, wenn Sie klären möchten, wo Sie dabei stehen. Das Sales-Team und ich beraten Sie gern.
 
@@ -2494,7 +2494,7 @@ Vielen Dank.
 
 **Autor:**   
 **Datum:**   
-**Wortanzahl:** 527  
+**Wortanzahl:** 477  
 **Original:** https://www.kerberos-compliance.com/wissen/blog/compliance-fort-bildungsangebote-fuer-2025  
 
 ---
@@ -2518,8 +2518,6 @@ Lassen Sie sich zum/zur DEKRA-zertifizierten Geldwäschebeauftragten ausbilden o
 Als Verpflichtete nach dem Geldwäschegesetz besteht für Sie und Ihre Mitarbeiter:innen eine fortlaufende Weiterbildungspflicht. Über unsere Kerberos Academy bieten wir branchenspezifische Mitarbeiterschulungen für alle nach dem GwG verpflichteten Branchen an. Für jede bestandenen Kurs erhalten Sie und Ihre Mitarbeiter:innen Schulungszertifikate, die als Nachweis zur Einhaltung der Weiterbildungspflicht vorgelegt werden können. Informieren Sie sich hier über unsere Schulungen und Angebote. [Zur Kerberos Academy](https://www.kerberos-compliance.com/loesungen/mitarbeiterschulungen)
 
 ## Webinare:
-
-Eine besondere Herausforderung für den Kunstsektor stellt seit jeher die Käuferidentifikation und Prüfung dar. Gerade hierfür macht die AMLR neue Vorgaben und schärft bestehende Regelungen nach. Ab dem 10. Juli 2027 gelten neue Bedingungen für die Bestimmung von wirtschaftlich Berechtigten (UBOs), PePs, Hochrisikoländern sowie neue Regelungen zur Einhaltung gezielter Finanzsanktionen.
 
 In diesem Webinar erfahren Makler, welche Pflichten nach dem Geldwäschegesetz heute schon für Sie gelten und wie sie sich auf ihre neuen Pflichten nach der EU-Anti-Geldwäsche-Verordnung ab dem 10. Juli 2027 vorbereiten.
 
@@ -4900,7 +4898,7 @@ Otis Benning Senior Associate Marketing
 
 **Autor:**   
 **Datum:**   
-**Wortanzahl:** 1,280  
+**Wortanzahl:** 1,230  
 **Original:** https://www.kerberos-compliance.com/wissen/blog/fiu-jahresbericht-es-gibt-sie-noch-die-guten-nachrichten-oder  
 
 ---
@@ -4978,8 +4976,6 @@ Hierzu schreibt der Leiter der FIU im Vorwort des Jahresberichts 2023: „Ich se
 Auch wir von Kerberos sind hier aktiv – beispielsweise durch regelmäßige Informationsangebote für Verpflichtete zur effektiven Abgabe von Verdachtsmeldungen sowie der Einhaltung weiterer Pflichten nach dem Geldwäschegesetz.
 
 Alle aktuellen Webinar-Angebote finden Sie hier: [Unsere Veranstaltungen](https://www.kerberos-compliance.com/wissen/veranstaltungen)
-
-Eine besondere Herausforderung für den Kunstsektor stellt seit jeher die Käuferidentifikation und Prüfung dar. Gerade hierfür macht die AMLR neue Vorgaben und schärft bestehende Regelungen nach. Ab dem 10. Juli 2027 gelten neue Bedingungen für die Bestimmung von wirtschaftlich Berechtigten (UBOs), PePs, Hochrisikoländern sowie neue Regelungen zur Einhaltung gezielter Finanzsanktionen.
 
 In diesem Webinar erfahren Makler, welche Pflichten nach dem Geldwäschegesetz heute schon für Sie gelten und wie sie sich auf ihre neuen Pflichten nach der EU-Anti-Geldwäsche-Verordnung ab dem 10. Juli 2027 vorbereiten.
 
@@ -5307,7 +5303,7 @@ Otis Benning Senior Associate Marketing
 
 **Autor:**   
 **Datum:**   
-**Wortanzahl:** 1,226  
+**Wortanzahl:** 1,176  
 **Original:** https://www.kerberos-compliance.com/wissen/blog/geldwaesche-im-deutschen-immobiliensektor-bleibt-milliardenproblem  
 
 ---
@@ -5321,8 +5317,6 @@ Otis Benning Senior Associate Marketing
 ---
 
 Veröffentlicht: 2025-06-20
-
-Eine besondere Herausforderung für den Kunstsektor stellt seit jeher die Käuferidentifikation und Prüfung dar. Gerade hierfür macht die AMLR neue Vorgaben und schärft bestehende Regelungen nach. Ab dem 10. Juli 2027 gelten neue Bedingungen für die Bestimmung von wirtschaftlich Berechtigten (UBOs), PePs, Hochrisikoländern sowie neue Regelungen zur Einhaltung gezielter Finanzsanktionen.
 
 In diesem Webinar erfahren Makler, welche Pflichten nach dem Geldwäschegesetz heute schon für Sie gelten und wie sie sich auf ihre neuen Pflichten nach der EU-Anti-Geldwäsche-Verordnung ab dem 10. Juli 2027 vorbereiten.
 
@@ -7032,7 +7026,7 @@ Dann melde Sie sich gerne bei uns. [Unsere Expert:innen helfen Ihnen gerne weite
 
 **Autor:**   
 **Datum:**   
-**Wortanzahl:** 1,091  
+**Wortanzahl:** 1,041  
 **Original:** https://www.kerberos-compliance.com/wissen/blog/immobiliensektor-behrdenprfungen-und-kundensorgfaltspflichten-richtig-meistern  
 
 ---
@@ -7050,8 +7044,6 @@ Veröffentlicht: 2025-03-26
 Als Immobilienmakler gehören Sie zu den nach dem Geldwäschegesetz (GwG) verpflichteten Unternehmen. Die gesetzlichen Anforderungen an die Geldwäscheprävention sind komplex und erfordern ein strukturiertes Vorgehen. In diesem Beitrag geben wir Ihnen einen praxisnahen Überblick über die wichtigsten Compliance-Anforderungen für Ihre tägliche Arbeit.
 
 Dazu informieren unsere Expert:innen in regelmäßigen Webinaren über Pflichten & Lösungsansätze für Verpflichtete nach dem Geldwäschegesetz. Stellen Sie unseren Expert:innen live & kostenfrei Ihre Fragen:
-
-Eine besondere Herausforderung für den Kunstsektor stellt seit jeher die Käuferidentifikation und Prüfung dar. Gerade hierfür macht die AMLR neue Vorgaben und schärft bestehende Regelungen nach. Ab dem 10. Juli 2027 gelten neue Bedingungen für die Bestimmung von wirtschaftlich Berechtigten (UBOs), PePs, Hochrisikoländern sowie neue Regelungen zur Einhaltung gezielter Finanzsanktionen.
 
 In diesem Webinar erfahren Makler, welche Pflichten nach dem Geldwäschegesetz heute schon für Sie gelten und wie sie sich auf ihre neuen Pflichten nach der EU-Anti-Geldwäsche-Verordnung ab dem 10. Juli 2027 vorbereiten.
 

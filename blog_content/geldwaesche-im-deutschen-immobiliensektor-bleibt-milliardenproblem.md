@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/geldwaesche-im-deutschen-immobiliensektor-bleibt-milliardenproblem"
 excerpt: ""
-crawled_at: "2026-12-01T19:01:12.974043"
+crawled_at: "2026-12-03T00:13:08.085640"
 ---
 
 # Geldwäsche im deutschen Immobiliensektor bleibt Milliardenproblem
@@ -16,8 +16,6 @@ crawled_at: "2026-12-01T19:01:12.974043"
 ---
 
 Veröffentlicht: 2025-06-20
-
-Eine besondere Herausforderung für den Kunstsektor stellt seit jeher die Käuferidentifikation und Prüfung dar. Gerade hierfür macht die AMLR neue Vorgaben und schärft bestehende Regelungen nach. Ab dem 10. Juli 2027 gelten neue Bedingungen für die Bestimmung von wirtschaftlich Berechtigten (UBOs), PePs, Hochrisikoländern sowie neue Regelungen zur Einhaltung gezielter Finanzsanktionen.
 
 In diesem Webinar erfahren Makler, welche Pflichten nach dem Geldwäschegesetz heute schon für Sie gelten und wie sie sich auf ihre neuen Pflichten nach der EU-Anti-Geldwäsche-Verordnung ab dem 10. Juli 2027 vorbereiten.
 

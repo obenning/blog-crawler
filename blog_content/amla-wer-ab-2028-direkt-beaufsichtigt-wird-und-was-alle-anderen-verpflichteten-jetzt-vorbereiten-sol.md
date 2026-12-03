@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/amla-wer-ab-2028-direkt-beaufsichtigt-wird-und-was-alle-anderen-verpflichteten-jetzt-vorbereiten-sollten"
 excerpt: ""
-crawled_at: "2026-12-01T18:59:43.673426"
+crawled_at: "2026-12-03T00:11:48.271137"
 ---
 
 # AMLA: Wer ab 2028 direkt beaufsichtigt wird – und was alle anderen Verpflichteten jetzt vorbereiten sollten
@@ -21,13 +21,13 @@ Ab 2028 übernimmt die Europäische Anti-Geldwäsche-Behörde AMLA mit Sitz in F
 
 ## Wer wird von der AMLA direkt beaufsichtigt?
 
-Direkt beaufsichtigt wird im Regelfall nur, wer drei Hürden nimmt. Sie betreffen ausschließlich Kredit- und Finanzinstitute sowie Gruppen. Kanzleien, Steuerberater, Makler oder Güterhändler gehören nicht dazu.
+Direkt beaufsichtigt wird im Regelfall nur, wer drei Hürden nimmt. Sie betreffen ausschließlich Kredit- und Finanzinstitute sowie deren Gruppen. Kanzleien, Steuerberater, Makler oder Güterhändler gehören nicht dazu.
 
 Die erste Hürde ist die Zahl der Mitgliedstaaten: Das Institut muss in mindestens sechs Mitgliedstaaten tätig sein ( [Art. 12 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#012.001) ). Wer das nicht erfüllt, bleibt bei der BaFin.
 
 Die zweite Hürde klärt, was als Tätigkeit in einem Mitgliedstaat zählt. Das konkretisiert ein technischer Regulierungsstandard (RTS) nach [Art. 12 Abs. 7 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#012.007) . Der Entwurf verlangt bei Dienstleistungen ohne Niederlassung je Staat mehr als 20.000 dort ansässige Kunden oder mehr als 50 Mio. € Transaktionsvolumen dieser Kunden im Vorjahr.
 
-Die dritte Hürde ist das Restrisiko, also das Risiko, das nach Abzug der Wirkung Ihrer Kontrollen übrig bleibt. Die AMLA muss es als hoch einstufen ( [Art. 13 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#013.001) ), nach dem Entwurf bei einem Score ab 3,25 auf einer Skala von 1 bis 4, bei Gruppen gruppenweit ( [Art. 12 Abs. 3 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#012.003) ). Ein hohes inhärentes Risiko allein genügt daher nicht, denn beim Restrisiko wirkt auch die Qualität Ihrer Kontrollen mit ( [Art. 12 Abs. 6 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#012.006) ). Wer alle drei Haken setzen kann, kann zum Kreis der Kandidaten gehören.
+Die dritte Hürde ist das Restrisiko, also das Risiko, das nach Abzug der Wirkung Ihrer Kontrollen übrig bleibt. Die AMLA muss es als hoch einstufen ( [Art. 13 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#013.001) ). Nach dem RTS-Entwurf ist das ab einem Score von 3,25 auf einer Skala von 1 bis 4 der Fall. Bei Gruppen wird das Restrisiko für die gesamte Gruppe bewertet ( [Art. 12 Abs. 3 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#012.003) ). Ein hohes inhärentes Risiko allein genügt daher nicht, denn beim Restrisiko wirkt auch die Qualität Ihrer Kontrollen mit ( [Art. 12 Abs. 6 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#012.006) ). Wer alle drei Haken setzen kann, kann zum Kreis der Kandidaten gehören.
 
 Im ersten Zyklus gilt eine Höchstzahl von 40 Instituten ( [Art. 106 Abs. 2 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#106.002) ). Der Zeitplan beginnt mit der Datenerhebung: Wer als vorläufig geeignetes Institut bis zum 31. März 2027 zur zweiten Datenerhebung (Stichtag 31. Dezember 2026) angeschrieben wird, steht damit bereits auf dem Radar der AMLA. Bis zum 1. Juli 2027 leitet die AMLA die Auswahl ein und schließt sie binnen sechs Monaten ab. Sechs Monate nach Veröffentlichung der Liste beginnt die direkte Aufsicht, rechnerisch also spätestens Mitte 2028. Danach wird alle drei Jahre neu bewertet: Ein Institut kann dann aus der direkten Aufsicht herausfallen, ein anderes nachrücken ( [Art. 13 Abs. 4 und 6 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#013.004) ).
 
@@ -35,7 +35,7 @@ Im ersten Zyklus gilt eine Höchstzahl von 40 Instituten ( [Art. 106 Abs. 2 AMLA
 
 Bei direkt beaufsichtigten Instituten darf die AMLA Informationen anfordern, vor Ort prüfen und Maßnahmen verhängen. Dazu bildet sie für jedes ausgewählte Institut ein gemeinsames Aufsichtsteam, das sich aus eigenen Mitarbeitenden und Mitarbeitenden der BaFin zusammensetzt und von der AMLA koordiniert wird ( [Art. 16 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#016.001) ). Angeforderte Informationen müssen dabei unverzüglich, eindeutig, zutreffend und vollständig vorliegen ( [Art. 17 Abs. 2 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#017.002) ). Vor Ort prüft die AMLA nach Unterrichtung der BaFin, im Einzelfall auch ohne Vorankündigung ( [Art. 19 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#019.001) ).
 
-Bei schwerwiegenden, wiederholten oder systematischen Verstößen gegen Sorgfalts-, gruppenweite oder Meldepflichten in mindestens zwei Mitgliedstaaten kann der Grundbetrag der Geldbuße mindestens 500.000 €, höchstens 2 Mio. € oder 1 % des Jahresumsatzes betragen, je nachdem, welcher Wert höher ist. Bei großen Instituten ist deshalb meist der Umsatzanteil maßgeblich ( [Art. 22 Abs. 3 lit. a AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#022.003) ). Das sind erhebliche Summen: Nach Zu- und Abschlägen darf die Buße 10 % des jährlichen Gesamtumsatzes nicht übersteigen ( [Art. 22 Abs. 6 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#022.006) ). Außerdem macht die AMLA Beschlüsse über Geldbußen, Zwangsgelder und bestimmte Aufsichtsmaßnahmen grundsätzlich bekannt ( [Art. 25 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#025.001) ).
+Bei schwerwiegenden, wiederholten oder systematischen Verstößen gegen Sorgfalts-, gruppenweite oder Meldepflichten in mindestens zwei Mitgliedstaaten kann der Grundbetrag der Geldbuße mindestens 500.000 €, höchstens 2 Mio. € oder 1 % des Jahresumsatzes betragen, je nachdem, welcher Wert höher ist. Bei großen Instituten ist deshalb meist der Umsatzanteil maßgeblich ( [Art. 22 Abs. 3 lit. a AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#022.003) ). Das sind erhebliche Summen: Nach Zu- und Abschlägen darf die Buße 10 % des jährlichen Gesamtumsatzes nicht übersteigen ( [Art. 22 Abs. 6 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#022.006) ). Außerdem kann die AMLA Beschlüsse über Geldbußen, Zwangsgelder und bestimmte Aufsichtsmaßnahmen grundsätzlich bekannt machen ( [Art. 25 Abs. 1 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#025.001) ).
 
 ## Was ändert sich für Verpflichtete ohne direkte AMLA-Aufsicht?
 
@@ -61,7 +61,7 @@ Bereiten Sie sich vor, indem Sie Ihre Daten auswertbar machen, Risikobewertung u
 - Compliance-Funktion stärken: Der Compliance-Manager muss Mitglied des Leitungsorgans sein und für ausreichende Ressourcen sorgen ( [Art. 11 Abs. 1 AMLR](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#011.001) ). Eine Benennung unterhalb der Leitungsebene genügt dafür vermutlich nicht. Der Geldwäschebeauftragte (MLRO) braucht eine ausreichend hohe hierarchische Stellung ( [Art. 11 Abs. 2 AMLR](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#011.002) ).
 - Auskunftsfähig sein: Unterlagen müssen Sie unverzüglich und vollständig vorlegen können ( [Art. 17 Abs. 2 AMLA-VO](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401620#017.002) ).
 
-## Fazit
+### Fazit
 
 Die direkte AMLA-Aufsicht trifft nur wenige Institute. Die einheitliche Methode, die Leitlinien und der Datenhunger der Aufseher betreffen dagegen fast alle Verpflichteten. Wer seine Daten, seine Risikobewertung und seine Compliance-Funktion jetzt sortiert, ist auf beide Aufsichtswege deutlich besser vorbereitet. Sprechen Sie uns an, wenn Sie klären möchten, wo Sie dabei stehen. Das Sales-Team und ich beraten Sie gern.
 

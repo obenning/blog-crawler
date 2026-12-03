@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/kyc-leicht-gemacht-geldwscheprvention-ist-digital"
 excerpt: ""
-crawled_at: "2026-12-01T19:02:03.393737"
+crawled_at: "2026-12-03T00:13:52.801781"
 ---
 
 # KYC leicht gemacht: Geldwäscheprävention ist digital

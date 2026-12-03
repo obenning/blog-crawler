@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/geldwasche-am-beispiel-des-menschenhandels"
 excerpt: ""
-crawled_at: "2026-12-01T19:03:18.323410"
+crawled_at: "2026-12-03T00:15:04.373876"
 ---
 
 # Geldwäsche am Beispiel des Menschenhandels
