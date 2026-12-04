@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-03T00:15:14.487132",
-  "total_articles": 146,
+  "generated": "2026-12-04T03:04:00.215845",
+  "total_articles": 147,
   "articles": [
     {
       "filename": "21-jahriger-sohn-von-clanchef-abou-chaker-ersteigert-villen-fur-uber-7-millionen-euro.md",
@@ -901,6 +901,16 @@
       "excerpt": "# Kryptowerte im Fokus: Die neuen BaFin-Auslegungshinweise zum Geldwäschegesetz\n\n**Autor:**   \n**Datum:**   \n**URL:** https://www.kerberos-compliance.com/wissen/blog/kryptowerte-im-fokus-die-neuen-baf...",
       "raw_url": "https://raw.githubusercontent.com/obenning/blog-crawler/main/blog_content/kryptowerte-im-fokus-die-neuen-bafin-auslegungshinweise-zum-geldwaeschegesetz.md",
       "word_count": 623
+    },
+    {
+      "filename": "kunsthandel-und-eu-geldwaescheverordnung-wer-ab-juli-2027-verpflichtet-ist-und-was-sich-aendert.md",
+      "title": "Kunsthandel und EU-Geldwäscheverordnung: Wer ab Juli 2027 verpflichtet ist und was sich ändert",
+      "author": "",
+      "date": "",
+      "url": "https://www.kerberos-compliance.com/wissen/blog/kunsthandel-und-eu-geldwaescheverordnung-wer-ab-juli-2027-verpflichtet-ist-und-was-sich-aendert",
+      "excerpt": "# Kunsthandel und EU-Geldwäscheverordnung: Wer ab Juli 2027 verpflichtet ist und was sich ändert\n\n**Autor:**   \n**Datum:**   \n**URL:** https://www.kerberos-compliance.com/wissen/blog/kunsthandel-und-e...",
+      "raw_url": "https://raw.githubusercontent.com/obenning/blog-crawler/main/blog_content/kunsthandel-und-eu-geldwaescheverordnung-wer-ab-juli-2027-verpflichtet-ist-und-was-sich-aendert.md",
+      "word_count": 1148
     },
     {
       "filename": "kyc-bei-kapitalverwaltungsgesellschaften-effektive-geldwaeschepraevention-im-fokus.md",

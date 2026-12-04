@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/prufungen-im-nacken-darum-lohnt-sich-pravention"
 excerpt: ""
-crawled_at: "2026-12-03T00:14:52.532537"
+crawled_at: "2026-12-04T03:03:39.742821"
 ---
 
 # Prüfungen im Nacken - darum lohnt sich Prävention

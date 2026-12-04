@@ -1,10 +1,10 @@
 # Blog Content Archive
 
-Automatisch gecrawlt am: 2026-12-03 00:15:14
+Automatisch gecrawlt am: 2026-12-04 03:04:00
 
 **Statistik:**
-- Gesamt Artikel: 143
-- Erfolgreich gecrawlt: 143
+- Gesamt Artikel: 144
+- Erfolgreich gecrawlt: 144
 - Fehlgeschlagen: 0
 
 **Quelle:** https://www.kerberos-compliance.com/wissen/blog
@@ -58,6 +58,7 @@ Automatisch gecrawlt am: 2026-12-03 00:15:14
 - [Geldwäsche in Deutschland – Zahlen, Daten, Fakten](geldwasche-in-deutschland-zahlen-daten-fakten.md) -  ()
 - [“Fakt ist, dass Geldwäscher auch Freie Berufe ausnutzen”](fakt-ist-dass-geldwscher-auch-freie-berufe-ausnutzen.md) -  ()
 - [Das Verdachtsmeldewesen ist kein Bürokratie-Marathon, sondern ein Frühwarnsystem](das-verdachtsmeldewesen-ist-kein-buerokratie-marathon-sondern-ein-fruehwarnsystem.md) -  ()
+- [Kunsthandel und EU-Geldwäscheverordnung: Wer ab Juli 2027 verpflichtet ist und was sich ändert](kunsthandel-und-eu-geldwaescheverordnung-wer-ab-juli-2027-verpflichtet-ist-und-was-sich-aendert.md) -  ()
 - [Wer sich bei der FIU registrieren muss - und warum die Aufsicht bald mitzählen kann](wer-sich-bei-der-fiu-registrieren-muss.md) -  ()
 - [Wiederkehrende Pflichten zur Geldwäscheprävention](wiederwiederkehrende-pflichten-zur-geldwaschepravention.md) -  ()
 - [“Die Aufsicht wird nicht lockerer werden, im Gegenteil”](die-aufsicht-wird-nicht-locker-lassen-interview.md) -  ()

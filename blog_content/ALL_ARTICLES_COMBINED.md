@@ -1,8 +1,8 @@
 # 📚 Kerberos Compliance Blog - Alle Artikel
 
-**Generiert:** 03.12.2026 00:15
-**Anzahl Artikel:** 147
-**Gesamtwortanzahl:** 129,672
+**Generiert:** 04.12.2026 03:04
+**Anzahl Artikel:** 148
+**Gesamtwortanzahl:** 130,836
 
 ---
 
@@ -99,62 +99,63 @@
 89. [Know Your Customer" für freie Berufe: Herausforderungen und Lösungsansätze für Anwält:innen und Notar:innen](#know-your-customer-für-freie-berufe-herausforderungen-und-lösungsansätze-für-anwältinnen-und-notarinnen)
 90. [Know Your Customer (KYC) – oder was passieren kann, wenn man es nicht tut](#know-your-customer-kyc--oder-was-passieren-kann-wenn-man-es-nicht-tut)
 91. [Kryptowerte im Fokus: Die neuen BaFin-Auslegungshinweise zum Geldwäschegesetz](#kryptowerte-im-fokus-die-neuen-bafinauslegungshinweise-zum-geldwäschegesetz)
-92. [KYC bei Kapitalverwaltungsgesellschaften: Effektive Geldwäscheprävention im Fokus](#kyc-bei-kapitalverwaltungsgesellschaften-effektive-geldwäscheprävention-im-fokus)
-93. [KYC in der Praxis: Digitale Lösungen für effiziente Sorgfaltspflichten](#kyc-in-der-praxis-digitale-lösungen-für-effiziente-sorgfaltspflichten)
-94. [KYC leicht gemacht: Geldwäscheprävention ist digital](#kyc-leicht-gemacht-geldwäscheprävention-ist-digital)
-95. [KYC/AML API: Ergebnisberichte in Sekunden](#kycaml-api-ergebnisberichte-in-sekunden)
-96. [Machen Sie KI zu Ihrem Wettbewerbsvorteil – KI-Schulungen bei Kerberos](#machen-sie-ki-zu-ihrem-wettbewerbsvorteil--kischulungen-bei-kerberos)
-97. [“Ich habe das Gefühl, dass nicht ankommt, das reale Gefahren bestehen.” Interview mit mafianeindanke-Mitglied Eva Blöchl](#ich-habe-das-gefühl-dass-nicht-ankommt-das-reale-gefahren-bestehen-interview-mit-mafianeindankemitglied-eva-blöchl)
-98. [Make-or-Buy: Geldwäschebeauftragte für KVGen effizient organisieren](#makeorbuy-geldwäschebeauftragte-für-kvgen-effizient-organisieren)
-99. [Mehr Aufsicht, bessere Prävention? Was die BaFin-Offensive für Verpflichtete wirklich bedeutet](#mehr-aufsicht-bessere-prävention-was-die-bafinoffensive-für-verpflichtete-wirklich-bedeutet)
-100. [MiCA: Der neue EU-Regulierungsrahmen für Kryptowerte](#mica-der-neue-euregulierungsrahmen-für-kryptowerte)
-101. [MLRO-Strategien für deutsche Finanzdienstleister: CEO-Leitfaden 2025](#mlrostrategien-für-deutsche-finanzdienstleister-ceoleitfaden-2025)
-102. [Neue Auslegungs- und Anwendungshinweise der BaFin](#neue-auslegungs-und-anwendungshinweise-der-bafin)
-103. [Neue Auslegungs- und Anwendungshinweise zum Geldwäschegesetz für die Anwaltschaft](#neue-auslegungs-und-anwendungshinweise-zum-geldwäschegesetz-für-die-anwaltschaft)
-104. [Neue EU-Vorschriften zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung: Ein erster Überblick](#neue-euvorschriften-zur-bekämpfung-von-geldwäsche-und-terrorismusfinanzierung-ein-erster-überblick)
-105. [Neue GwG-Meldeverordnung: Standardisierung von Verdachtsmeldungen ab Oktober 2025](#neue-gwgmeldeverordnung-standardisierung-von-verdachtsmeldungen-ab-oktober-2025)
-106. [Neues Datenschutzabkommen zwischen der EU und den USA beschlossen](#neues-datenschutzabkommen-zwischen-der-eu-und-den-usa-beschlossen)
-107. [Ongoing Monitoring nach Artikel 26 EU-AML VO: Was sich ab Juli 2027 ändert](#ongoing-monitoring-nach-artikel-26-euaml-vo-was-sich-ab-juli-2027-ändert)
-108. [Operation Chargeback: Wenn Compliance-Systeme versagen – Eine Analyse des AML-Experten Frank Lässig](#operation-chargeback-wenn-compliancesysteme-versagen--eine-analyse-des-amlexperten-frank-lässig)
-109. [Übergangsregelungen: Pflicht zur Registrierung im Meldeportal goAML](#übergangsregelungen-pflicht-zur-registrierung-im-meldeportal-goaml)
-110. [DEKRA-Zertifizierung zum KYC-Specialist: Anti-Geldwäsche-Experten teilen in neuer Weiterbildung Praxiswissen](#dekrazertifizierung-zum-kycspecialist-antigeldwäscheexperten-teilen-in-neuer-weiterbildung-praxiswissen)
-111. [Portrait: Daniel Thelesklaf, zukünftiger Leiter der Financial Intelligence Unit (FIU) in Deutschland](#portrait-daniel-thelesklaf-zukünftiger-leiter-der-financial-intelligence-unit-fiu-in-deutschland)
-112. [Präventionsmaßnahmen gegen Geldwäsche und Terrorismusfinanzierung](#präventionsmaßnahmen-gegen-geldwäsche-und-terrorismusfinanzierung)
-113. [Pressekonferenz: FIU stellt Jahresbericht 2024 vor](#pressekonferenz-fiu-stellt-jahresbericht-2024-vor)
-114. [Prüfungen im Nacken - darum lohnt sich Prävention](#prüfungen-im-nacken--darum-lohnt-sich-prävention)
-115. [Rückgang bei Geldwäsche-Verdachtsmeldungen: Was steckt dahinter?](#rückgang-bei-geldwäscheverdachtsmeldungen-was-steckt-dahinter)
-116. [Rechnungsversand per E-Mail: Neue Rechtslage nach OLG-Urteil](#rechnungsversand-per-email-neue-rechtslage-nach-olgurteil)
-117. [Registrieren lohnt sich! FIU-Jahresbericht 2025 - Learnings für Verpflichtete](#registrieren-lohnt-sich-fiujahresbericht-2025--learnings-für-verpflichtete)
-118. [Risikoanalyse 2027: Warum Ihre Einstufung und die der Aufsicht auseinanderlaufen können](#risikoanalyse-2027-warum-ihre-einstufung-und-die-der-aufsicht-auseinanderlaufen-können)
-119. [Risikomanagement für Factoring & Leasing-Gesellschaften nach EU-AML-Verordnung](#risikomanagement-für-factoring--leasinggesellschaften-nach-euamlverordnung)
-120. [Die Standards kommen - aber rechtzeitig? RTS-Lücken auf dem Weg zum 10. Juli 2027](#die-standards-kommen--aber-rechtzeitig-rtslücken-auf-dem-weg-zum-10-juli-2027)
-121. [Russland-Sanktionen - 5 Tipps zur Risikoreduzierung](#russlandsanktionen--5-tipps-zur-risikoreduzierung)
-122. [Sanktionen und was sie bedeuten](#sanktionen-und-was-sie-bedeuten)
-123. [Sanktionscompliance ab Juli 2027: Was die EU-AML-VO neu von Ihnen verlangt](#sanktionscompliance-ab-juli-2027-was-die-euamlvo-neu-von-ihnen-verlangt)
-124. [Schleswig-Holstein: Bußgelder in der Geldwäscheaufsicht steigen um 115 Prozent](#schleswigholstein-bußgelder-in-der-geldwäscheaufsicht-steigen-um-115-prozent)
-125. [“Schutzmaßnahmen „auslaufen“ zu lassen, scheint mir gefährlich” - Interview mit dem Compliance Beauftragten der thyssenkrupp AG](#schutzmaßnahmen-auslaufen-zu-lassen-scheint-mir-gefährlich--interview-mit-dem-compliance-beauftragten-der-thyssenkrupp-ag)
-126. [Stärkung Ihrer Cyber-Abwehr](#stärkung-ihrer-cyberabwehr)
-127. [Terrorismusfinanzierung in der Risikoanalyse: Was Verpflichtete jetzt getrennt bewerten müssen](#terrorismusfinanzierung-in-der-risikoanalyse-was-verpflichtete-jetzt-getrennt-bewerten-müssen)
-128. [Transparenzregister, koordinierte Aufsicht, erweiterter Datenaustausch: Die systemischen GwG-Änderungen des ZFG-Referentenentwurfs](#transparenzregister-koordinierte-aufsicht-erweiterter-datenaustausch-die-systemischen-gwgänderungen-des-zfgreferentenentwurfs)
-129. [Transparenzregistereintragung: 1.415 Unternehmen am Pranger](#transparenzregistereintragung-1415-unternehmen-am-pranger)
-130. [Übergangsregelungen: Transparenzregister – Noch auf dem neuesten Stand?](#übergangsregelungen-transparenzregister--noch-auf-dem-neuesten-stand)
-131. [UBO-Identifizierung nach der EU-AML-Verordnung: Was sich ab Juli 2027 grundlegend ändert](#uboidentifizierung-nach-der-euamlverordnung-was-sich-ab-juli-2027-grundlegend-ändert)
-132. [„Unverzüglichkeit“ und „Vollständigkeit“ – Gemeinsame Orientierungshilfe der BaFin und FIU](#unverzüglichkeit-und-vollständigkeit--gemeinsame-orientierungshilfe-der-bafin-und-fiu)
-133. [US-Cloud-Anbieter im Fokus: Datenschutzrisiken und Handlungsempfehlungen](#uscloudanbieter-im-fokus-datenschutzrisiken-und-handlungsempfehlungen)
-134. [Verdachtsmeldungen nach § 43 GwG: Was die BaFin/FIU-Orientierungshilfe konkret bedeutet](#verdachtsmeldungen-nach--43-gwg-was-die-bafinfiuorientierungshilfe-konkret-bedeutet)
-135. [Vermögensentzug ohne Strafurteil: Was §§ 52a–52n ZFG-Referentenentwurf für Verpflichtete bedeuten](#vermögensentzug-ohne-strafurteil-was--52a52n-zfgreferentenentwurf-für-verpflichtete-bedeuten)
-136. [Verschärfte Meldepflichten bei Immobilientransaktionen - die wichtigsten Änderungen der GwGMeldV-Immobilien 2025](#verschärfte-meldepflichten-bei-immobilientransaktionen--die-wichtigsten-änderungen-der-gwgmeldvimmobilien-2025)
-137. [Verstöße gegen das Geldwäschegesetz - Bußgelder und Prüfungen von 2017-2022](#verstöße-gegen-das-geldwäschegesetz--bußgelder-und-prüfungen-von-20172022)
-138. [Vom Krisenherd zum Vertrauensturbo: Umgang mit Datenschutzbeschwerden](#vom-krisenherd-zum-vertrauensturbo-umgang-mit-datenschutzbeschwerden)
-139. [Von Sommerloch keine Spur - der Kampf gegen Finanzkriminalität in den Medien](#von-sommerloch-keine-spur--der-kampf-gegen-finanzkriminalität-in-den-medien)
-140. [Vonovia – Korruptionsskandal mit Vorbildcharakter](#vonovia--korruptionsskandal-mit-vorbildcharakter)
-141. [Warum sind Risikoanalysen nach dem Geldwäschegesetz (GwG) so wichtig?](#warum-sind-risikoanalysen-nach-dem-geldwäschegesetz-gwg-so-wichtig)
-142. [Weihnachtsgrüße von Christian Tsambikakis - Geschäftsführer](#weihnachtsgrüße-von-christian-tsambikakis--geschäftsführer)
-143. [Wer sich bei der FIU registrieren muss - und warum die Aufsicht bald mitzählen kann](#wer-sich-bei-der-fiu-registrieren-muss--und-warum-die-aufsicht-bald-mitzählen-kann)
-144. [Wie steht es um die Bekämpfung von Geldwäsche in Deutschland? Und warum?](#wie-steht-es-um-die-bekämpfung-von-geldwäsche-in-deutschland-und-warum)
-145. [Wiederkehrende Pflichten zur Geldwäscheprävention – Update Ende 2025](#wiederkehrende-pflichten-zur-geldwäscheprävention--update-ende-2025)
-146. [Wiederkehrende Pflichten zur Geldwäscheprävention](#wiederkehrende-pflichten-zur-geldwäscheprävention)
-147. [Zwischen Innovation und Risiko - Kryptowährungen im Fokus des Geldwäschebeauftragten](#zwischen-innovation-und-risiko--kryptowährungen-im-fokus-des-geldwäschebeauftragten)
+92. [Kunsthandel und EU-Geldwäscheverordnung: Wer ab Juli 2027 verpflichtet ist und was sich ändert](#kunsthandel-und-eugeldwäscheverordnung-wer-ab-juli-2027-verpflichtet-ist-und-was-sich-ändert)
+93. [KYC bei Kapitalverwaltungsgesellschaften: Effektive Geldwäscheprävention im Fokus](#kyc-bei-kapitalverwaltungsgesellschaften-effektive-geldwäscheprävention-im-fokus)
+94. [KYC in der Praxis: Digitale Lösungen für effiziente Sorgfaltspflichten](#kyc-in-der-praxis-digitale-lösungen-für-effiziente-sorgfaltspflichten)
+95. [KYC leicht gemacht: Geldwäscheprävention ist digital](#kyc-leicht-gemacht-geldwäscheprävention-ist-digital)
+96. [KYC/AML API: Ergebnisberichte in Sekunden](#kycaml-api-ergebnisberichte-in-sekunden)
+97. [Machen Sie KI zu Ihrem Wettbewerbsvorteil – KI-Schulungen bei Kerberos](#machen-sie-ki-zu-ihrem-wettbewerbsvorteil--kischulungen-bei-kerberos)
+98. [“Ich habe das Gefühl, dass nicht ankommt, das reale Gefahren bestehen.” Interview mit mafianeindanke-Mitglied Eva Blöchl](#ich-habe-das-gefühl-dass-nicht-ankommt-das-reale-gefahren-bestehen-interview-mit-mafianeindankemitglied-eva-blöchl)
+99. [Make-or-Buy: Geldwäschebeauftragte für KVGen effizient organisieren](#makeorbuy-geldwäschebeauftragte-für-kvgen-effizient-organisieren)
+100. [Mehr Aufsicht, bessere Prävention? Was die BaFin-Offensive für Verpflichtete wirklich bedeutet](#mehr-aufsicht-bessere-prävention-was-die-bafinoffensive-für-verpflichtete-wirklich-bedeutet)
+101. [MiCA: Der neue EU-Regulierungsrahmen für Kryptowerte](#mica-der-neue-euregulierungsrahmen-für-kryptowerte)
+102. [MLRO-Strategien für deutsche Finanzdienstleister: CEO-Leitfaden 2025](#mlrostrategien-für-deutsche-finanzdienstleister-ceoleitfaden-2025)
+103. [Neue Auslegungs- und Anwendungshinweise der BaFin](#neue-auslegungs-und-anwendungshinweise-der-bafin)
+104. [Neue Auslegungs- und Anwendungshinweise zum Geldwäschegesetz für die Anwaltschaft](#neue-auslegungs-und-anwendungshinweise-zum-geldwäschegesetz-für-die-anwaltschaft)
+105. [Neue EU-Vorschriften zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung: Ein erster Überblick](#neue-euvorschriften-zur-bekämpfung-von-geldwäsche-und-terrorismusfinanzierung-ein-erster-überblick)
+106. [Neue GwG-Meldeverordnung: Standardisierung von Verdachtsmeldungen ab Oktober 2025](#neue-gwgmeldeverordnung-standardisierung-von-verdachtsmeldungen-ab-oktober-2025)
+107. [Neues Datenschutzabkommen zwischen der EU und den USA beschlossen](#neues-datenschutzabkommen-zwischen-der-eu-und-den-usa-beschlossen)
+108. [Ongoing Monitoring nach Artikel 26 EU-AML VO: Was sich ab Juli 2027 ändert](#ongoing-monitoring-nach-artikel-26-euaml-vo-was-sich-ab-juli-2027-ändert)
+109. [Operation Chargeback: Wenn Compliance-Systeme versagen – Eine Analyse des AML-Experten Frank Lässig](#operation-chargeback-wenn-compliancesysteme-versagen--eine-analyse-des-amlexperten-frank-lässig)
+110. [Übergangsregelungen: Pflicht zur Registrierung im Meldeportal goAML](#übergangsregelungen-pflicht-zur-registrierung-im-meldeportal-goaml)
+111. [DEKRA-Zertifizierung zum KYC-Specialist: Anti-Geldwäsche-Experten teilen in neuer Weiterbildung Praxiswissen](#dekrazertifizierung-zum-kycspecialist-antigeldwäscheexperten-teilen-in-neuer-weiterbildung-praxiswissen)
+112. [Portrait: Daniel Thelesklaf, zukünftiger Leiter der Financial Intelligence Unit (FIU) in Deutschland](#portrait-daniel-thelesklaf-zukünftiger-leiter-der-financial-intelligence-unit-fiu-in-deutschland)
+113. [Präventionsmaßnahmen gegen Geldwäsche und Terrorismusfinanzierung](#präventionsmaßnahmen-gegen-geldwäsche-und-terrorismusfinanzierung)
+114. [Pressekonferenz: FIU stellt Jahresbericht 2024 vor](#pressekonferenz-fiu-stellt-jahresbericht-2024-vor)
+115. [Prüfungen im Nacken - darum lohnt sich Prävention](#prüfungen-im-nacken--darum-lohnt-sich-prävention)
+116. [Rückgang bei Geldwäsche-Verdachtsmeldungen: Was steckt dahinter?](#rückgang-bei-geldwäscheverdachtsmeldungen-was-steckt-dahinter)
+117. [Rechnungsversand per E-Mail: Neue Rechtslage nach OLG-Urteil](#rechnungsversand-per-email-neue-rechtslage-nach-olgurteil)
+118. [Registrieren lohnt sich! FIU-Jahresbericht 2025 - Learnings für Verpflichtete](#registrieren-lohnt-sich-fiujahresbericht-2025--learnings-für-verpflichtete)
+119. [Risikoanalyse 2027: Warum Ihre Einstufung und die der Aufsicht auseinanderlaufen können](#risikoanalyse-2027-warum-ihre-einstufung-und-die-der-aufsicht-auseinanderlaufen-können)
+120. [Risikomanagement für Factoring & Leasing-Gesellschaften nach EU-AML-Verordnung](#risikomanagement-für-factoring--leasinggesellschaften-nach-euamlverordnung)
+121. [Die Standards kommen - aber rechtzeitig? RTS-Lücken auf dem Weg zum 10. Juli 2027](#die-standards-kommen--aber-rechtzeitig-rtslücken-auf-dem-weg-zum-10-juli-2027)
+122. [Russland-Sanktionen - 5 Tipps zur Risikoreduzierung](#russlandsanktionen--5-tipps-zur-risikoreduzierung)
+123. [Sanktionen und was sie bedeuten](#sanktionen-und-was-sie-bedeuten)
+124. [Sanktionscompliance ab Juli 2027: Was die EU-AML-VO neu von Ihnen verlangt](#sanktionscompliance-ab-juli-2027-was-die-euamlvo-neu-von-ihnen-verlangt)
+125. [Schleswig-Holstein: Bußgelder in der Geldwäscheaufsicht steigen um 115 Prozent](#schleswigholstein-bußgelder-in-der-geldwäscheaufsicht-steigen-um-115-prozent)
+126. [“Schutzmaßnahmen „auslaufen“ zu lassen, scheint mir gefährlich” - Interview mit dem Compliance Beauftragten der thyssenkrupp AG](#schutzmaßnahmen-auslaufen-zu-lassen-scheint-mir-gefährlich--interview-mit-dem-compliance-beauftragten-der-thyssenkrupp-ag)
+127. [Stärkung Ihrer Cyber-Abwehr](#stärkung-ihrer-cyberabwehr)
+128. [Terrorismusfinanzierung in der Risikoanalyse: Was Verpflichtete jetzt getrennt bewerten müssen](#terrorismusfinanzierung-in-der-risikoanalyse-was-verpflichtete-jetzt-getrennt-bewerten-müssen)
+129. [Transparenzregister, koordinierte Aufsicht, erweiterter Datenaustausch: Die systemischen GwG-Änderungen des ZFG-Referentenentwurfs](#transparenzregister-koordinierte-aufsicht-erweiterter-datenaustausch-die-systemischen-gwgänderungen-des-zfgreferentenentwurfs)
+130. [Transparenzregistereintragung: 1.415 Unternehmen am Pranger](#transparenzregistereintragung-1415-unternehmen-am-pranger)
+131. [Übergangsregelungen: Transparenzregister – Noch auf dem neuesten Stand?](#übergangsregelungen-transparenzregister--noch-auf-dem-neuesten-stand)
+132. [UBO-Identifizierung nach der EU-AML-Verordnung: Was sich ab Juli 2027 grundlegend ändert](#uboidentifizierung-nach-der-euamlverordnung-was-sich-ab-juli-2027-grundlegend-ändert)
+133. [„Unverzüglichkeit“ und „Vollständigkeit“ – Gemeinsame Orientierungshilfe der BaFin und FIU](#unverzüglichkeit-und-vollständigkeit--gemeinsame-orientierungshilfe-der-bafin-und-fiu)
+134. [US-Cloud-Anbieter im Fokus: Datenschutzrisiken und Handlungsempfehlungen](#uscloudanbieter-im-fokus-datenschutzrisiken-und-handlungsempfehlungen)
+135. [Verdachtsmeldungen nach § 43 GwG: Was die BaFin/FIU-Orientierungshilfe konkret bedeutet](#verdachtsmeldungen-nach--43-gwg-was-die-bafinfiuorientierungshilfe-konkret-bedeutet)
+136. [Vermögensentzug ohne Strafurteil: Was §§ 52a–52n ZFG-Referentenentwurf für Verpflichtete bedeuten](#vermögensentzug-ohne-strafurteil-was--52a52n-zfgreferentenentwurf-für-verpflichtete-bedeuten)
+137. [Verschärfte Meldepflichten bei Immobilientransaktionen - die wichtigsten Änderungen der GwGMeldV-Immobilien 2025](#verschärfte-meldepflichten-bei-immobilientransaktionen--die-wichtigsten-änderungen-der-gwgmeldvimmobilien-2025)
+138. [Verstöße gegen das Geldwäschegesetz - Bußgelder und Prüfungen von 2017-2022](#verstöße-gegen-das-geldwäschegesetz--bußgelder-und-prüfungen-von-20172022)
+139. [Vom Krisenherd zum Vertrauensturbo: Umgang mit Datenschutzbeschwerden](#vom-krisenherd-zum-vertrauensturbo-umgang-mit-datenschutzbeschwerden)
+140. [Von Sommerloch keine Spur - der Kampf gegen Finanzkriminalität in den Medien](#von-sommerloch-keine-spur--der-kampf-gegen-finanzkriminalität-in-den-medien)
+141. [Vonovia – Korruptionsskandal mit Vorbildcharakter](#vonovia--korruptionsskandal-mit-vorbildcharakter)
+142. [Warum sind Risikoanalysen nach dem Geldwäschegesetz (GwG) so wichtig?](#warum-sind-risikoanalysen-nach-dem-geldwäschegesetz-gwg-so-wichtig)
+143. [Weihnachtsgrüße von Christian Tsambikakis - Geschäftsführer](#weihnachtsgrüße-von-christian-tsambikakis--geschäftsführer)
+144. [Wer sich bei der FIU registrieren muss - und warum die Aufsicht bald mitzählen kann](#wer-sich-bei-der-fiu-registrieren-muss--und-warum-die-aufsicht-bald-mitzählen-kann)
+145. [Wie steht es um die Bekämpfung von Geldwäsche in Deutschland? Und warum?](#wie-steht-es-um-die-bekämpfung-von-geldwäsche-in-deutschland-und-warum)
+146. [Wiederkehrende Pflichten zur Geldwäscheprävention – Update Ende 2025](#wiederkehrende-pflichten-zur-geldwäscheprävention--update-ende-2025)
+147. [Wiederkehrende Pflichten zur Geldwäscheprävention](#wiederkehrende-pflichten-zur-geldwäscheprävention)
+148. [Zwischen Innovation und Risiko - Kryptowährungen im Fokus des Geldwäschebeauftragten](#zwischen-innovation-und-risiko--kryptowährungen-im-fokus-des-geldwäschebeauftragten)
 
 ---
 
@@ -336,17 +337,17 @@ Die drei Tage können nur abgekürzt werden, wenn eine Staatsanwaltschaft oder d
 
 **Autor:** Unknown  
 **Datum:**   
-**Wortanzahl:** 1,758  
+**Wortanzahl:** 1,774  
 
 ---
 
 # Blog Content Archive
 
-Automatisch gecrawlt am: 2026-12-03 00:15:14
+Automatisch gecrawlt am: 2026-12-04 03:04:00
 
 **Statistik:**
-- Gesamt Artikel: 143
-- Erfolgreich gecrawlt: 143
+- Gesamt Artikel: 144
+- Erfolgreich gecrawlt: 144
 - Fehlgeschlagen: 0
 
 **Quelle:** https://www.kerberos-compliance.com/wissen/blog
@@ -400,6 +401,7 @@ Automatisch gecrawlt am: 2026-12-03 00:15:14
 - [Geldwäsche in Deutschland – Zahlen, Daten, Fakten](geldwasche-in-deutschland-zahlen-daten-fakten.md) -  ()
 - [“Fakt ist, dass Geldwäscher auch Freie Berufe ausnutzen”](fakt-ist-dass-geldwscher-auch-freie-berufe-ausnutzen.md) -  ()
 - [Das Verdachtsmeldewesen ist kein Bürokratie-Marathon, sondern ein Frühwarnsystem](das-verdachtsmeldewesen-ist-kein-buerokratie-marathon-sondern-ein-fruehwarnsystem.md) -  ()
+- [Kunsthandel und EU-Geldwäscheverordnung: Wer ab Juli 2027 verpflichtet ist und was sich ändert](kunsthandel-und-eu-geldwaescheverordnung-wer-ab-juli-2027-verpflichtet-ist-und-was-sich-aendert.md) -  ()
 - [Wer sich bei der FIU registrieren muss - und warum die Aufsicht bald mitzählen kann](wer-sich-bei-der-fiu-registrieren-muss.md) -  ()
 - [Wiederkehrende Pflichten zur Geldwäscheprävention](wiederwiederkehrende-pflichten-zur-geldwaschepravention.md) -  ()
 - [“Die Aufsicht wird nicht lockerer werden, im Gegenteil”](die-aufsicht-wird-nicht-locker-lassen-interview.md) -  ()
@@ -7676,7 +7678,76 @@ Florian Peters Head of AML Compliance
 
 ---
 
-## 92. KYC bei Kapitalverwaltungsgesellschaften: Effektive Geldwäscheprävention im Fokus
+## 92. Kunsthandel und EU-Geldwäscheverordnung: Wer ab Juli 2027 verpflichtet ist und was sich ändert
+
+**Autor:**   
+**Datum:**   
+**Wortanzahl:** 1,148  
+**Original:** https://www.kerberos-compliance.com/wissen/blog/kunsthandel-und-eu-geldwaescheverordnung-wer-ab-juli-2027-verpflichtet-ist-und-was-sich-aendert  
+
+---
+
+# Kunsthandel und EU-Geldwäscheverordnung: Wer ab Juli 2027 verpflichtet ist und was sich ändert
+
+**Autor:**   
+**Datum:**   
+**URL:** https://www.kerberos-compliance.com/wissen/blog/kunsthandel-und-eu-geldwaescheverordnung-wer-ab-juli-2027-verpflichtet-ist-und-was-sich-aendert
+
+---
+
+Datum: 2026-12-03
+
+Ab dem 10. Juli 2027 gilt die EU-Geldwäscheverordnung (AMLR) unmittelbar in jedem Mitgliedstaat ( [Art. 90 AMLR](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#art_90) ). Im Kunstbereich spricht sie nicht mehr von Kunstgegenständen, sondern von Kulturgütern. Dieser Beitrag zeigt, wer verpflichtet ist, welche Werke erfasst sind und was sich ändert.
+
+## Wer ist im Kunsthandel heute und ab Juli 2027 verpflichtet?
+
+Heute gehören Kunstvermittler zu den Verpflichteten, also wer gewerblich Kaufverträge über Kunstgegenstände vermittelt, auch als Auktionator oder Galerist ( [§ 2 Abs. 1 Nr. 16 GwG](https://www.gesetze-im-internet.de/gwg_2017/__2.html) , [§ 1 Abs. 23 GwG](https://www.gesetze-im-internet.de/gwg_2017/__1.html) ). Das volle Risikomanagement beginnt für sie erst bei Transaktionen ab 10.000 € ( [§ 4 Abs. 5 GwG](https://www.gesetze-im-internet.de/gwg_2017/__4.html) ). Ab Juli 2027 erfasst die AMLR-Personen, die mit Kulturgütern handeln oder dabei vermitteln, auch Kunstgalerien und Auktionshäuser, sofern eine Transaktion oder verbundene Transaktionen mindestens 10.000 € erreichen ( [Art. 3 Nr. 3 lit. i AMLR](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#art_3) ).
+
+## Welche Werke gelten als Kulturgüter?
+
+Kulturgüter sind die Güter, die in Anhang I der [Verordnung (EG) Nr. 116/2009](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32009R0116) aufgeführt sind ( [Art. 2 Abs. 1 Nr. 56 AMLR](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#002.001) ). Für zeitgenössische Kunst sind vor allem Gemälde, Aquarelle, Gouachen und Pastelle, Zeichnungen und Mosaike, Original-Druckgrafik, Skulpturen sowie Fotografien und Filme einschlägig. Erfasst sind sie nur, wenn sie älter als 50 Jahre sind und nicht mehr den Urheberinnen und Urhebern gehören; bei Kommissionsgeschäften ist deshalb zu klären, wem das Werk noch gehört. Hinzu kommen Mindestwerte (für weitere Kategorien, etwa Original-Druckgrafik, sehen Sie in Anhang I Teil B nach): 150.000 € bei Gemälden, 30.000 € bei Aquarellen, Gouachen und Pastellen, 50.000 € bei Skulpturen und je 15.000 € bei Zeichnungen, Mosaiken, Fotografien und Filmen.
+
+Ein Gemälde, das höchstens zehn Jahre alt ist und bis zu 40.000 € kostet, fällt demnach nicht darunter. Eine abschließende Einschätzung ist nur im Einzelfall möglich; dieses Beispiel gilt ohne Gewähr. Ob Deutschland den Kreis der Verpflichteten über die Verordnung hinaus erweitert, ist noch offen; der erste Entwurf eines Nachfolgegesetzes zum GwG nutzt diesen Spielraum nach unserem Kenntnisstand nicht.
+
+## Wer übernimmt die Compliance-Funktion?
+
+Jeder Verpflichtete braucht einen Geldwäschebeauftragten (MLRO), den das Leitungsorgan ernennt ( [Art. 11 Abs. 2 AMLR](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#011.002) ); im Einpersonenbetrieb nimmt diese Person die Aufgaben selbst wahr ( [Art. 11 Abs. 7 AMLR](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#011.007) ). Zusätzlich benennen Sie ein Mitglied des Leitungsorgans als Compliance-Manager ( [Art. 11 Abs. 1 AMLR](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#011.001) ). Beide Funktionen kann dieselbe Person übernehmen, wenn Art und Größe des Geschäfts das Rechtfertigen; einen gesetzlich vorgeschriebenen Stellvertreter sieht die AMLR nicht vor. Aufgaben lassen sich nach [Art. 18 AMLR](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#018.001) auslagern. Unsere Geldwäschebeauftragten können die Funktion als MLRO-as-a-Service nach aktuellem Stand zum großen Teil übernehmen; den AML desk erhalten Sie in jedem unserer Pakete.
+
+## Was ändert sich bei Kundenprüfung, Bargeld und Sanktionen?
+
+Das System aus allgemeinen, vereinfachten und verstärkten Sorgfaltspflichten bleibt im Kern bestehen ( [Art. 19 bis 46 AMLR](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#019.001) ). Bei natürlichen Personen verlangt die AMLR mehr Angaben: Zu erfassen sind alle Vor- und Nachnamen, Geburtsort und -datum, alle Staatsangehörigkeiten, der gewöhnliche Aufenthaltsort, gegebenenfalls die nationale Identifikationsnummer sowie falls verfügbar die Steuer-ID ( [Art. 22 Abs. 1 lit. a](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#022.001) ). Deutsche haben keine nationale Identifikationsnummer im engeren Sinn; gemeint sind Nummern wie die polnische PESEL oder die niederländische BSN. Wie die Aufsichtsbehörden „falls verfügbar“ bei der Steuer-ID auslegen, ist noch offen; wir gehen derzeit davon aus, dass sie bei Deutschen zu erheben ist.
+
+Wirtschaftlicher Eigentümer ist, wer 25 % oder mehr der Anteile oder Stimmrechte hält ( [Art. 52 Abs. 1](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#052.001) ) oder Kontrolle ausübt ( [Art. 53](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#053.001) ); bisher gilt „mehr als 25 %“. Auch seine Angaben werden umfangreicher, etwa Wohnanschrift, Wohnsitzland, Staatsangehörigkeiten und die Nummer eines Ausweisdokuments ( [Art. 22 Abs. 2](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#022.002) i. V. m. [Art. 62 Abs. 1 UA 2 lit. a](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#062.001) ). Barzahlungen sind auf höchstens 10.000 € begrenzt, auch bei zusammenhängenden Vorgängen; Zahlungen zwischen Privatpersonen, die nicht beruflich handeln, sind ausgenommen ( [Art. 80 Abs. 1](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#080.001) und [Abs. 4](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#080.004) ). Die Risikobewertung muss außerdem das Risiko erfassen, gezielte finanzielle Sanktionen nicht umzusetzen oder zu umgehen ( [Art. 10 Abs. 1](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#010.001) ).
+
+## Praxiswissen KYC Stand heute - welche Unterlagen brauche ich bei Gesellschaften, Vereinen, Stiftungen und Museen?
+
+Die folgenden Hinweise beschreiben den heutigen Stand nach dem GwG. Bei juristischen Personen wie GmbH oder GmbH & Co. KG erheben Sie Angaben wie Firma, Rechtsform, Registernummer, Sitz und Vertretungsorgane ( [§ 11 Abs. 4 Nr. 2 GwG](https://www.gesetze-im-internet.de/gwg_2017/__11.html) ) und belegen sie per Handelsregisterauszug oder dokumentierter Einsichtnahme. Den Transparenzregister-Auszug holen Sie selbst ein oder fragen ihn beim Kunden an; Abweichungen sind zu melden (Unstimmigkeitsmeldung §23a GwG). Bei einer nicht eingetragenen GbR ermitteln Sie alle vertretungsberechtigten Gesellschafter über den Gesellschaftsvertrag. Wirtschaftlich Berechtigte von Vereinen müssen ebenfalls im Transparenzregister eingetragen werden. Lässt sich bei Vereinen kein wirtschaftlich Berechtigter ermitteln, gilt der gesetzliche Vertreter, in der Regel der Vorstand, als wirtschaftlich Berechtigter ( [§ 3 Abs. 2 Satz 5 GwG](https://www.gesetze-im-internet.de/gwg_2017/__3.html) ); hat ein Mitglied laut Satzung mehr als 25 % der Stimmrechte, ist es ebenfalls zu identifizieren. Bei rechtsfähigen Stiftungen nennt [§ 3 Abs. 3 GwG](https://www.gesetze-im-internet.de/gwg_2017/__3.html) unter anderem Treugeber (Settlor), Vorstand und Begünstigte, die Einsicht ins Transparenzregister genügt. Ggf. sind weitere Informationen aus Unterlagen wie der Stiftungssatzung zu entnehmen. Öffentliche Träger von Museen haben in der Regel keinen wirtschaftlich Berechtigten, die zu erfassenden Angaben können auch aus öffentlichen Quellen wie einem Impressum entnommen werden.  Grundsätzlich gilt, dass bei allen juristischen Personen oder Personengesellschaften die auftretende Person zu identifizieren ist. Bei öffentlichen Trägern, für die vereinfachte Sorgfaltspflichten angenommen werden können, genügt für die Identifizierung der auftretenden Person beispielsweise auch der Dienstausweis.
+
+## Checkliste für Ihre Vorbereitung
+
+- Prüfen Sie je Werk: Kategorie in Anhang I, Alter über 50 Jahre, Eigentum, Mindestwert.
+- Erfassen Sie bei Transaktionen ab 10.000 € auch verbundene Geschäfte.
+- Erweitern Sie Ihre KYC-Formulare um die zusätzlichen Datenfelder.
+- Berechnen Sie die wirtschaftlichen Eigentümer nach der Schwelle „ab 25 %“.
+- Nehmen Sie Barzahlungen nur bis 10.000 € an ( [Art. 80 Abs. 1 AMLR](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624#080.001) ).
+- Beziehen Sie Sanktionsrisiken in Ihre Risikoanalyse ein.
+- Klären Sie, wer Geldwäschebeauftragter (MLRO) und Compliance-Manager wird.
+
+## Fazit
+
+Ob ein Haus 2027 verpflichtet ist, entscheiden Kategorie, Alter, Eigentum und Wert des Werks sowie die Schwelle von 10.000 € je Transaktion. Offen sind noch Einzelfragen, etwa zum gemischten Handel; RTS, Leitlinien und Vorgaben der Aufsichtsbehörden stehen aus. Wir prüfen Personen und Unternehmen für Sie im AML desk (KYC/KYB, Compliance Screening); wo die Lage komplex wird, etwa bei der Einordnung wirtschaftlich Berechtigter, beauftragen Sie dort eine Expertenprüfung durch unsere Expertinnen und Experten. Gehen Sie als Nächstes Ihre Bestandskunden mit der Checkliste durch und sprechen Sie uns bei offenen Fragen gern an.
+
+Von Dr. Anna Bolz (Head of AML Compliance) und Lena Pütz (Head of Projects), Kerberos Compliance.
+
+Quellen: [VO (EU) 2024/1624](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=OJ:L_202401624) · [GwG](https://www.gesetze-im-internet.de/gwg_2017/) · [VO (EG) Nr. 116/2009](https://eur-lex.europa.eu/legal-content/DE/TXT/HTML/?uri=CELEX:32009R0116)
+
+Dr. Anna Bolz Head of AML Compliance - Real Economy & Regulated Markets (Finance)
+
+Lena Pütz Head of Projects (Compliance) [lena.puetz@kerberos-cms.com](mailto:lena.puetz@kerberos-cms.com) +49 221 65088968
+
+---
+
+## 93. KYC bei Kapitalverwaltungsgesellschaften: Effektive Geldwäscheprävention im Fokus
 
 **Autor:**   
 **Datum:**   
@@ -7754,7 +7825,7 @@ Florian Peters Head of AML Compliance
 
 ---
 
-## 93. KYC in der Praxis: Digitale Lösungen für effiziente Sorgfaltspflichten
+## 94. KYC in der Praxis: Digitale Lösungen für effiziente Sorgfaltspflichten
 
 **Autor:**   
 **Datum:**   
@@ -7859,7 +7930,7 @@ Mischa Wolf Manager Compliance Analytics
 
 ---
 
-## 94. KYC leicht gemacht: Geldwäscheprävention ist digital
+## 95. KYC leicht gemacht: Geldwäscheprävention ist digital
 
 **Autor:**   
 **Datum:**   
@@ -7943,7 +8014,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 95. KYC/AML API: Ergebnisberichte in Sekunden
+## 96. KYC/AML API: Ergebnisberichte in Sekunden
 
 **Autor:**   
 **Datum:**   
@@ -8011,7 +8082,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 96. Machen Sie KI zu Ihrem Wettbewerbsvorteil – KI-Schulungen bei Kerberos
+## 97. Machen Sie KI zu Ihrem Wettbewerbsvorteil – KI-Schulungen bei Kerberos
 
 **Autor:**   
 **Datum:**   
@@ -8089,7 +8160,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 97. “Ich habe das Gefühl, dass nicht ankommt, das reale Gefahren bestehen.” Interview mit mafianeindanke-Mitglied Eva Blöchl
+## 98. “Ich habe das Gefühl, dass nicht ankommt, das reale Gefahren bestehen.” Interview mit mafianeindanke-Mitglied Eva Blöchl
 
 **Autor:**   
 **Datum:**   
@@ -8158,7 +8229,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 98. Make-or-Buy: Geldwäschebeauftragte für KVGen effizient organisieren
+## 99. Make-or-Buy: Geldwäschebeauftragte für KVGen effizient organisieren
 
 **Autor:**   
 **Datum:**   
@@ -8252,7 +8323,7 @@ Laura Schäfer Managerin AML Compliance
 
 ---
 
-## 99. Mehr Aufsicht, bessere Prävention? Was die BaFin-Offensive für Verpflichtete wirklich bedeutet
+## 100. Mehr Aufsicht, bessere Prävention? Was die BaFin-Offensive für Verpflichtete wirklich bedeutet
 
 **Autor:**   
 **Datum:**   
@@ -8317,7 +8388,7 @@ Frank Lässig Senior AML Compliance Manager
 
 ---
 
-## 100. MiCA: Der neue EU-Regulierungsrahmen für Kryptowerte
+## 101. MiCA: Der neue EU-Regulierungsrahmen für Kryptowerte
 
 **Autor:**   
 **Datum:**   
@@ -8526,7 +8597,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 101. MLRO-Strategien für deutsche Finanzdienstleister: CEO-Leitfaden 2025
+## 102. MLRO-Strategien für deutsche Finanzdienstleister: CEO-Leitfaden 2025
 
 **Autor:**   
 **Datum:**   
@@ -8609,7 +8680,7 @@ Thomas Manzey Head of AML Compliance - Financial & Payment Services
 
 ---
 
-## 102. Neue Auslegungs- und Anwendungshinweise der BaFin
+## 103. Neue Auslegungs- und Anwendungshinweise der BaFin
 
 **Autor:**   
 **Datum:**   
@@ -8655,7 +8726,7 @@ Frank Lässig Senior AML Compliance Manager
 
 ---
 
-## 103. Neue Auslegungs- und Anwendungshinweise zum Geldwäschegesetz für die Anwaltschaft
+## 104. Neue Auslegungs- und Anwendungshinweise zum Geldwäschegesetz für die Anwaltschaft
 
 **Autor:**   
 **Datum:**   
@@ -8735,7 +8806,7 @@ Dr. Anna Bolz Head of AML Compliance - Real Economy & Regulated Markets (Finance
 
 ---
 
-## 104. Neue EU-Vorschriften zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung: Ein erster Überblick
+## 105. Neue EU-Vorschriften zur Bekämpfung von Geldwäsche und Terrorismusfinanzierung: Ein erster Überblick
 
 **Autor:**   
 **Datum:**   
@@ -8829,7 +8900,7 @@ Die finalen Texte des AML-Pakets müssen noch förmlich angenommen und verabschi
 
 ---
 
-## 105. Neue GwG-Meldeverordnung: Standardisierung von Verdachtsmeldungen ab Oktober 2025
+## 106. Neue GwG-Meldeverordnung: Standardisierung von Verdachtsmeldungen ab Oktober 2025
 
 **Autor:**   
 **Datum:**   
@@ -8906,7 +8977,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 106. Neues Datenschutzabkommen zwischen der EU und den USA beschlossen
+## 107. Neues Datenschutzabkommen zwischen der EU und den USA beschlossen
 
 **Autor:**   
 **Datum:**   
@@ -8944,7 +9015,7 @@ Max Schrems hat mit seiner Organisation noyb [angekündigt](https://noyb.eu/de/e
 
 ---
 
-## 107. Ongoing Monitoring nach Artikel 26 EU-AML VO: Was sich ab Juli 2027 ändert
+## 108. Ongoing Monitoring nach Artikel 26 EU-AML VO: Was sich ab Juli 2027 ändert
 
 **Autor:**   
 **Datum:**   
@@ -9043,7 +9114,7 @@ Florian Peters Head of AML Compliance
 
 ---
 
-## 108. Operation Chargeback: Wenn Compliance-Systeme versagen – Eine Analyse des AML-Experten Frank Lässig
+## 109. Operation Chargeback: Wenn Compliance-Systeme versagen – Eine Analyse des AML-Experten Frank Lässig
 
 **Autor:**   
 **Datum:**   
@@ -9164,7 +9235,7 @@ Frank Lässig Senior AML Compliance Manager
 
 ---
 
-## 109. Übergangsregelungen: Pflicht zur Registrierung im Meldeportal goAML
+## 110. Übergangsregelungen: Pflicht zur Registrierung im Meldeportal goAML
 
 **Autor:**   
 **Datum:**   
@@ -9225,7 +9296,7 @@ Die beste Prüfungsvorbereitung heißt Kerberos:
 
 ---
 
-## 110. DEKRA-Zertifizierung zum KYC-Specialist: Anti-Geldwäsche-Experten teilen in neuer Weiterbildung Praxiswissen
+## 111. DEKRA-Zertifizierung zum KYC-Specialist: Anti-Geldwäsche-Experten teilen in neuer Weiterbildung Praxiswissen
 
 **Autor:**   
 **Datum:**   
@@ -9274,7 +9345,7 @@ Kerberos Compliance-Managementsysteme GmbH www.kerberos-compliance.com Im Zollha
 
 ---
 
-## 111. Portrait: Daniel Thelesklaf, zukünftiger Leiter der Financial Intelligence Unit (FIU) in Deutschland
+## 112. Portrait: Daniel Thelesklaf, zukünftiger Leiter der Financial Intelligence Unit (FIU) in Deutschland
 
 **Autor:**   
 **Datum:**   
@@ -9323,7 +9394,7 @@ Hierfür ist eine wirksame und pragmatische Zusammenarbeit mit den Partnerbehör
 
 ---
 
-## 112. Präventionsmaßnahmen gegen Geldwäsche und Terrorismusfinanzierung
+## 113. Präventionsmaßnahmen gegen Geldwäsche und Terrorismusfinanzierung
 
 **Autor:**   
 **Datum:**   
@@ -9346,7 +9417,7 @@ Veröffentlicht: 2025-05-21
 
 ---
 
-## 113. Pressekonferenz: FIU stellt Jahresbericht 2024 vor
+## 114. Pressekonferenz: FIU stellt Jahresbericht 2024 vor
 
 **Autor:**   
 **Datum:**   
@@ -9443,7 +9514,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 114. Prüfungen im Nacken - darum lohnt sich Prävention
+## 115. Prüfungen im Nacken - darum lohnt sich Prävention
 
 **Autor:**   
 **Datum:**   
@@ -9508,7 +9579,7 @@ Der Bundesverband Deutscher Versicherungskaufleute (BVK) wies vor kurzem seine M
 
 ---
 
-## 115. Rückgang bei Geldwäsche-Verdachtsmeldungen: Was steckt dahinter?
+## 116. Rückgang bei Geldwäsche-Verdachtsmeldungen: Was steckt dahinter?
 
 **Autor:**   
 **Datum:**   
@@ -9580,7 +9651,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 116. Rechnungsversand per E-Mail: Neue Rechtslage nach OLG-Urteil
+## 117. Rechnungsversand per E-Mail: Neue Rechtslage nach OLG-Urteil
 
 **Autor:**   
 **Datum:**   
@@ -9648,7 +9719,7 @@ Fatima Thönnes Manager GDPR Compliance
 
 ---
 
-## 117. Registrieren lohnt sich! FIU-Jahresbericht 2025 - Learnings für Verpflichtete
+## 118. Registrieren lohnt sich! FIU-Jahresbericht 2025 - Learnings für Verpflichtete
 
 **Autor:**   
 **Datum:**   
@@ -9739,7 +9810,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 118. Risikoanalyse 2027: Warum Ihre Einstufung und die der Aufsicht auseinanderlaufen können
+## 119. Risikoanalyse 2027: Warum Ihre Einstufung und die der Aufsicht auseinanderlaufen können
 
 **Autor:**   
 **Datum:**   
@@ -9824,7 +9895,7 @@ Frank Lässig Senior AML Compliance Manager
 
 ---
 
-## 119. Risikomanagement für Factoring & Leasing-Gesellschaften nach EU-AML-Verordnung
+## 120. Risikomanagement für Factoring & Leasing-Gesellschaften nach EU-AML-Verordnung
 
 **Autor:**   
 **Datum:**   
@@ -9919,7 +9990,7 @@ Fabian Müller Manager AML Compliance
 
 ---
 
-## 120. Die Standards kommen - aber rechtzeitig? RTS-Lücken auf dem Weg zum 10. Juli 2027
+## 121. Die Standards kommen - aber rechtzeitig? RTS-Lücken auf dem Weg zum 10. Juli 2027
 
 **Autor:**   
 **Datum:**   
@@ -10034,7 +10105,7 @@ Thomas Manzey Head of AML Compliance - Financial & Payment Services
 
 ---
 
-## 121. Russland-Sanktionen - 5 Tipps zur Risikoreduzierung
+## 122. Russland-Sanktionen - 5 Tipps zur Risikoreduzierung
 
 **Autor:**   
 **Datum:**   
@@ -10093,7 +10164,7 @@ Wichtig bei Sanktionen zu beachten ist, dass sie auch dann gelten, wenn die Gesc
 
 ---
 
-## 122. Sanktionen und was sie bedeuten
+## 123. Sanktionen und was sie bedeuten
 
 **Autor:**   
 **Datum:**   
@@ -10212,7 +10283,7 @@ Am 16. Dezember 2022 verabschiedete die EU schon das neunte Sanktionspaket. Stan
 
 ---
 
-## 123. Sanktionscompliance ab Juli 2027: Was die EU-AML-VO neu von Ihnen verlangt
+## 124. Sanktionscompliance ab Juli 2027: Was die EU-AML-VO neu von Ihnen verlangt
 
 **Autor:**   
 **Datum:**   
@@ -10324,7 +10395,7 @@ Frank Lässig Senior AML Compliance Manager
 
 ---
 
-## 124. Schleswig-Holstein: Bußgelder in der Geldwäscheaufsicht steigen um 115 Prozent
+## 125. Schleswig-Holstein: Bußgelder in der Geldwäscheaufsicht steigen um 115 Prozent
 
 **Autor:**   
 **Datum:**   
@@ -10460,7 +10531,7 @@ Frank Lässig Senior AML Compliance Manager
 
 ---
 
-## 125. “Schutzmaßnahmen „auslaufen“ zu lassen, scheint mir gefährlich” - Interview mit dem Compliance Beauftragten der thyssenkrupp AG
+## 126. “Schutzmaßnahmen „auslaufen“ zu lassen, scheint mir gefährlich” - Interview mit dem Compliance Beauftragten der thyssenkrupp AG
 
 **Autor:**   
 **Datum:**   
@@ -10509,7 +10580,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 126. Stärkung Ihrer Cyber-Abwehr
+## 127. Stärkung Ihrer Cyber-Abwehr
 
 **Autor:**   
 **Datum:**   
@@ -10548,7 +10619,7 @@ Bei Phishing-Simulationen ist auch das Thema Beschäftigtendatenschutz zu beacht
 
 ---
 
-## 127. Terrorismusfinanzierung in der Risikoanalyse: Was Verpflichtete jetzt getrennt bewerten müssen
+## 128. Terrorismusfinanzierung in der Risikoanalyse: Was Verpflichtete jetzt getrennt bewerten müssen
 
 **Autor:**   
 **Datum:**   
@@ -10659,7 +10730,7 @@ Fabian Müller Manager AML Compliance
 
 ---
 
-## 128. Transparenzregister, koordinierte Aufsicht, erweiterter Datenaustausch: Die systemischen GwG-Änderungen des ZFG-Referentenentwurfs
+## 129. Transparenzregister, koordinierte Aufsicht, erweiterter Datenaustausch: Die systemischen GwG-Änderungen des ZFG-Referentenentwurfs
 
 **Autor:**   
 **Datum:**   
@@ -10780,7 +10851,7 @@ Frank Lässig Senior AML Compliance Manager
 
 ---
 
-## 129. Transparenzregistereintragung: 1.415 Unternehmen am Pranger
+## 130. Transparenzregistereintragung: 1.415 Unternehmen am Pranger
 
 **Autor:**   
 **Datum:**   
@@ -10837,7 +10908,7 @@ Unseren Kund:innen stellen wir überdies auch einfache Video-Anleitungen für di
 
 ---
 
-## 130. Übergangsregelungen: Transparenzregister – Noch auf dem neuesten Stand?
+## 131. Übergangsregelungen: Transparenzregister – Noch auf dem neuesten Stand?
 
 **Autor:**   
 **Datum:**   
@@ -10868,7 +10939,7 @@ Sollten sie dies bislang nicht gemacht haben, wird es Zeit. Aus den veröffentli
 
 ---
 
-## 131. UBO-Identifizierung nach der EU-AML-Verordnung: Was sich ab Juli 2027 grundlegend ändert
+## 132. UBO-Identifizierung nach der EU-AML-Verordnung: Was sich ab Juli 2027 grundlegend ändert
 
 **Autor:**   
 **Datum:**   
@@ -10995,7 +11066,7 @@ Frank Lässig Senior AML Compliance Manager
 
 ---
 
-## 132. „Unverzüglichkeit“ und „Vollständigkeit“ – Gemeinsame Orientierungshilfe der BaFin und FIU
+## 133. „Unverzüglichkeit“ und „Vollständigkeit“ – Gemeinsame Orientierungshilfe der BaFin und FIU
 
 **Autor:**   
 **Datum:**   
@@ -11037,7 +11108,7 @@ Tobias Lequen Manager AML Compliance
 
 ---
 
-## 133. US-Cloud-Anbieter im Fokus: Datenschutzrisiken und Handlungsempfehlungen
+## 134. US-Cloud-Anbieter im Fokus: Datenschutzrisiken und Handlungsempfehlungen
 
 **Autor:**   
 **Datum:**   
@@ -11109,7 +11180,7 @@ Lena Pütz Head of Projects (Compliance) [lena.puetz@kerberos-cms.com](mailto:le
 
 ---
 
-## 134. Verdachtsmeldungen nach § 43 GwG: Was die BaFin/FIU-Orientierungshilfe konkret bedeutet
+## 135. Verdachtsmeldungen nach § 43 GwG: Was die BaFin/FIU-Orientierungshilfe konkret bedeutet
 
 **Autor:**   
 **Datum:**   
@@ -11211,7 +11282,7 @@ Maren Adam Principal AML Compliance
 
 ---
 
-## 135. Vermögensentzug ohne Strafurteil: Was §§ 52a–52n ZFG-Referentenentwurf für Verpflichtete bedeuten
+## 136. Vermögensentzug ohne Strafurteil: Was §§ 52a–52n ZFG-Referentenentwurf für Verpflichtete bedeuten
 
 **Autor:**   
 **Datum:**   
@@ -11323,7 +11394,7 @@ Laura Schäfer Managerin AML Compliance
 
 ---
 
-## 136. Verschärfte Meldepflichten bei Immobilientransaktionen - die wichtigsten Änderungen der GwGMeldV-Immobilien 2025
+## 137. Verschärfte Meldepflichten bei Immobilientransaktionen - die wichtigsten Änderungen der GwGMeldV-Immobilien 2025
 
 **Autor:**   
 **Datum:**   
@@ -11396,7 +11467,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 137. Verstöße gegen das Geldwäschegesetz - Bußgelder und Prüfungen von 2017-2022
+## 138. Verstöße gegen das Geldwäschegesetz - Bußgelder und Prüfungen von 2017-2022
 
 **Autor:**   
 **Datum:**   
@@ -11449,7 +11520,7 @@ Vor diesem Hintergrund lassen sich die Forderungen der EU-Richtlinie zur Einrich
 
 ---
 
-## 138. Vom Krisenherd zum Vertrauensturbo: Umgang mit Datenschutzbeschwerden
+## 139. Vom Krisenherd zum Vertrauensturbo: Umgang mit Datenschutzbeschwerden
 
 **Autor:**   
 **Datum:**   
@@ -11540,7 +11611,7 @@ Sven Fus Senior Manager GDPR Compliance
 
 ---
 
-## 139. Von Sommerloch keine Spur - der Kampf gegen Finanzkriminalität in den Medien
+## 140. Von Sommerloch keine Spur - der Kampf gegen Finanzkriminalität in den Medien
 
 **Autor:**   
 **Datum:**   
@@ -11698,7 +11769,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 140. Vonovia – Korruptionsskandal mit Vorbildcharakter
+## 141. Vonovia – Korruptionsskandal mit Vorbildcharakter
 
 **Autor:**   
 **Datum:**   
@@ -11779,7 +11850,7 @@ Hinweisgebersysteme zu betreiben ist unkompliziert. Kerberos bietet kostengünst
 
 ---
 
-## 141. Warum sind Risikoanalysen nach dem Geldwäschegesetz (GwG) so wichtig?
+## 142. Warum sind Risikoanalysen nach dem Geldwäschegesetz (GwG) so wichtig?
 
 **Autor:**   
 **Datum:**   
@@ -11831,7 +11902,7 @@ Daneben bieten insbesondere digitale Lösungen zur automatisierten Abfrage geldw
 
 ---
 
-## 142. Weihnachtsgrüße von Christian Tsambikakis - Geschäftsführer
+## 143. Weihnachtsgrüße von Christian Tsambikakis - Geschäftsführer
 
 **Autor:**   
 **Datum:**   
@@ -11866,7 +11937,7 @@ Christian Tsambikakis, Geschäftsführer
 
 ---
 
-## 143. Wer sich bei der FIU registrieren muss - und warum die Aufsicht bald mitzählen kann
+## 144. Wer sich bei der FIU registrieren muss - und warum die Aufsicht bald mitzählen kann
 
 **Autor:**   
 **Datum:**   
@@ -11932,7 +12003,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 144. Wie steht es um die Bekämpfung von Geldwäsche in Deutschland? Und warum?
+## 145. Wie steht es um die Bekämpfung von Geldwäsche in Deutschland? Und warum?
 
 **Autor:**   
 **Datum:**   
@@ -11991,7 +12062,7 @@ Anhand der Ergebnisse des Follow-Up-Reports lassen sich also die gröbsten Herau
 
 ---
 
-## 145. Wiederkehrende Pflichten zur Geldwäscheprävention – Update Ende 2025
+## 146. Wiederkehrende Pflichten zur Geldwäscheprävention – Update Ende 2025
 
 **Autor:**   
 **Datum:**   
@@ -12076,7 +12147,7 @@ Otis Benning Senior Associate Marketing
 
 ---
 
-## 146. Wiederkehrende Pflichten zur Geldwäscheprävention
+## 147. Wiederkehrende Pflichten zur Geldwäscheprävention
 
 **Autor:**   
 **Datum:**   
@@ -12121,7 +12192,7 @@ Um die Zertifizierung als Geldwäschebeauftragte, soweit diese vorhanden ist, zu
 
 ---
 
-## 147. Zwischen Innovation und Risiko - Kryptowährungen im Fokus des Geldwäschebeauftragten
+## 148. Zwischen Innovation und Risiko - Kryptowährungen im Fokus des Geldwäschebeauftragten
 
 **Autor:**   
 **Datum:**   

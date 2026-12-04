@@ -1,8 +1,8 @@
 {
-  "crawled_at": "2026-12-03T00:15:14.370584",
+  "crawled_at": "2026-12-04T03:04:00.122077",
   "base_url": "https://www.kerberos-compliance.com/wissen/blog",
-  "total_articles": 143,
-  "successful": 143,
+  "total_articles": 144,
+  "successful": 144,
   "failed": 0,
   "articles": [
     {
@@ -333,6 +333,13 @@
       "author": "",
       "date": "",
       "url": "https://www.kerberos-compliance.com/wissen/blog/das-verdachtsmeldewesen-ist-kein-buerokratie-marathon-sondern-ein-fruehwarnsystem"
+    },
+    {
+      "filename": "kunsthandel-und-eu-geldwaescheverordnung-wer-ab-juli-2027-verpflichtet-ist-und-was-sich-aendert.md",
+      "title": "Kunsthandel und EU-Geldwäscheverordnung: Wer ab Juli 2027 verpflichtet ist und was sich ändert",
+      "author": "",
+      "date": "",
+      "url": "https://www.kerberos-compliance.com/wissen/blog/kunsthandel-und-eu-geldwaescheverordnung-wer-ab-juli-2027-verpflichtet-ist-und-was-sich-aendert"
     },
     {
       "filename": "wer-sich-bei-der-fiu-registrieren-muss.md",
