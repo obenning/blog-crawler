@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/kunsthandel-und-eu-geldwaescheverordnung-wer-ab-juli-2027-verpflichtet-ist-und-was-sich-aendert"
 excerpt: ""
-crawled_at: "2026-12-05T10:27:29.383811"
+crawled_at: "2026-12-06T10:09:03.570106"
 ---
 
 # Kunsthandel und EU-Geldwäscheverordnung: Wer ab Juli 2027 verpflichtet ist und was sich ändert
