@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/weihnachtsgruesse-von-christian-tsambikakis-geschaeftsfuehrer"
 excerpt: ""
-crawled_at: "2026-12-06T10:09:44.486268"
+crawled_at: "2026-12-07T11:17:33.919669"
 ---
 
 # Weihnachtsgrüße von Christian Tsambikakis - Geschäftsführer

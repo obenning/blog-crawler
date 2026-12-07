@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/geldwaesche-im-immobiliensektor-was-makler-jetzt-wissen-muessen"
 excerpt: ""
-crawled_at: "2026-12-06T10:09:36.346204"
+crawled_at: "2026-12-07T11:17:25.845501"
 ---
 
 # Geldwäsche im Immobiliensektor: Was Makler jetzt wissen müssen
