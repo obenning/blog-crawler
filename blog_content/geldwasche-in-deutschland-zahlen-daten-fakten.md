@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/geldwasche-in-deutschland-zahlen-daten-fakten"
 excerpt: ""
-crawled_at: "2026-12-07T11:20:22.727718"
+crawled_at: "2026-12-08T13:04:48.696092"
 ---
 
 # Geldwäsche in Deutschland – Zahlen, Daten, Fakten
