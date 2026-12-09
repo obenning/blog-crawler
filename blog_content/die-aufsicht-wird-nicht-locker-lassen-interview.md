@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/die-aufsicht-wird-nicht-locker-lassen-interview"
 excerpt: ""
-crawled_at: "2026-12-08T13:01:28.078609"
+crawled_at: "2026-12-09T14:36:11.673875"
 ---
 
 # “Die Aufsicht wird nicht lockerer werden, im Gegenteil”

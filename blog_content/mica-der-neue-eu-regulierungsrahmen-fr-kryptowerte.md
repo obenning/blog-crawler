@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/mica-der-neue-eu-regulierungsrahmen-fr-kryptowerte"
 excerpt: ""
-crawled_at: "2026-12-08T13:03:08.457970"
+crawled_at: "2026-12-09T14:37:25.991183"
 ---
 
 # MiCA: Der neue EU-Regulierungsrahmen für Kryptowerte
