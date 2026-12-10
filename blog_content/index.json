@@ -1,8 +1,8 @@
 {
-  "crawled_at": "2026-12-09T14:38:58.091575",
+  "crawled_at": "2026-12-10T16:44:05.978636",
   "base_url": "https://www.kerberos-compliance.com/wissen/blog",
-  "total_articles": 144,
-  "successful": 144,
+  "total_articles": 145,
+  "successful": 145,
   "failed": 0,
   "articles": [
     {
@@ -221,6 +221,13 @@
       "author": "",
       "date": "",
       "url": "https://www.kerberos-compliance.com/wissen/blog/das-muessen-rechtsanwaelte-und-kanzleien-zur-ihren-pflichten-nach-dem-geldwaeschegesetz-wissen"
+    },
+    {
+      "filename": "geldwaeschepraevention-was-sich-im-herbst-2026-getan-hat-und-was-sie-jetzt-tun-sollten.md",
+      "title": "Geldwäscheprävention: Was sich im Herbst 2026 getan hat – und was Sie jetzt tun sollten",
+      "author": "",
+      "date": "",
+      "url": "https://www.kerberos-compliance.com/wissen/blog/geldwaeschepraevention-was-sich-im-herbst-2026-getan-hat-und-was-sie-jetzt-tun-sollten"
     },
     {
       "filename": "das-eu-aml-paket-neue-herausforderungen-fuer-die-geldwaeschepraevention.md",
