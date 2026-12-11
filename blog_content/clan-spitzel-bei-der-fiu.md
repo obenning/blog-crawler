@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/clan-spitzel-bei-der-fiu"
 excerpt: ""
-crawled_at: "2026-12-10T16:43:15.070361"
+crawled_at: "2026-12-11T17:57:44.481746"
 ---
 
 # Clan-Spitzel bei der Geldwäsche-Spezialeinheit
