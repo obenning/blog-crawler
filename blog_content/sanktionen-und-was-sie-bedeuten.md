@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/sanktionen-und-was-sie-bedeuten"
 excerpt: ""
-crawled_at: "2026-12-11T17:57:49.764851"
+crawled_at: "2026-12-12T16:47:45.350727"
 ---
 
 # Sanktionen und was sie bedeuten
