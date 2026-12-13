@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/kycaml-api"
 excerpt: ""
-crawled_at: "2026-12-12T16:46:22.236418"
+crawled_at: "2026-12-13T15:50:00.628635"
 ---
 
 # KYC/AML API: Ergebnisberichte in Sekunden
