@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/transparenzregistereintragung-1415-unternehmen-am-pranger"
 excerpt: ""
-crawled_at: "2026-12-13T15:51:20.455070"
+crawled_at: "2026-12-14T17:10:14.757514"
 ---
 
 # Transparenzregistereintragung: 1.415 Unternehmen am Pranger
