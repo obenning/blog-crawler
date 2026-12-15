@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/make-or-buy-geldwaeschebeauftragte-fuer-kvgen-effizient-organisieren"
 excerpt: ""
-crawled_at: "2026-12-14T17:09:21.788141"
+crawled_at: "2026-12-15T21:29:37.934993"
 ---
 
 # Make-or-Buy: Geldwäschebeauftragte für KVGen effizient organisieren

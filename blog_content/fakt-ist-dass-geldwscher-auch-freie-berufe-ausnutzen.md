@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/fakt-ist-dass-geldwscher-auch-freie-berufe-ausnutzen"
 excerpt: ""
-crawled_at: "2026-12-14T17:10:23.494053"
+crawled_at: "2026-12-15T21:30:34.331241"
 ---
 
 # “Fakt ist, dass Geldwäscher auch Freie Berufe ausnutzen”

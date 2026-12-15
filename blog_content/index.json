@@ -1,8 +1,8 @@
 {
-  "crawled_at": "2026-12-14T17:11:11.314456",
+  "crawled_at": "2026-12-15T21:31:18.189290",
   "base_url": "https://www.kerberos-compliance.com/wissen/blog",
-  "total_articles": 145,
-  "successful": 145,
+  "total_articles": 146,
+  "successful": 146,
   "failed": 0,
   "articles": [
     {
@@ -893,6 +893,13 @@
       "author": "",
       "date": "",
       "url": "https://www.kerberos-compliance.com/wissen/blog/der-neue-koalitionsvertrag-und-die-geldwschebekmpfung-was-erwartet-verpflichtete"
+    },
+    {
+      "filename": "immobilienmakler-und-geldwaesche-was-die-behoerde-heute-prueft-und-was-ab-juli-2027-gilt.md",
+      "title": "Immobilienmakler und Geldwäsche: Was die Behörde heute prüft und was ab Juli 2027 gilt",
+      "author": "",
+      "date": "",
+      "url": "https://www.kerberos-compliance.com/wissen/blog/immobilienmakler-und-geldwaesche-was-die-behoerde-heute-prueft-und-was-ab-juli-2027-gilt"
     },
     {
       "filename": "transparenzregister-koordinierte-aufsicht-erweiterter-datenaustausch-die-systemischen-gwg-aenderunge.md",

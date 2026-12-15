@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/geldwaesche-im-deutschen-immobiliensektor-bleibt-milliardenproblem"
 excerpt: ""
-crawled_at: "2026-12-14T17:09:09.981451"
+crawled_at: "2026-12-15T21:29:27.954100"
 ---
 
 # Geldwäsche im deutschen Immobiliensektor bleibt Milliardenproblem
@@ -17,9 +17,9 @@ crawled_at: "2026-12-14T17:09:09.981451"
 
 Veröffentlicht: 2025-06-20
 
-In diesem Webinar erfahren Makler, welche Pflichten nach dem Geldwäschegesetz heute schon für Sie gelten und wie sie sich auf ihre neuen Pflichten nach der EU-Anti-Geldwäsche-Verordnung ab dem 10. Juli 2027 vorbereiten.
-
 Ab dem 10.07.2027 gilt die AMLR. Für Kapitalverwaltungsgesellschaften bedeutet das klarere Governance, sauberes Investoren-KYC und feste Fristen bei langen Fondslaufzeiten. Das Webinar richtet sich an Geschäftsführung und Compliance Verantwortliche von KVGen.
+
+Ab dem 10. Juli 2027 gilt die EU-Geldwäscheverordnung unmittelbar. Dazu kommen neue Standards und Leitlinien der EU-Geldwäschebehörde AMLA, und ein deutsches Umsetzungsgesetz ist in Arbeit. Parallel ändern sich MaRisk, DORA und viele weitere Vorgaben. Wie behalten Compliance- und Rechtsabteilungen da den Überblick – und wer kümmert sich um was?
 
 Ihr Fonds steht, das Closing ist in Sicht, und die Geldwäscheprävention muss stehen, ohne dass Investoren wegen umständlichem KYC abspringen. Das Webinar richtet sich an Gründer:innen und Geschäftsführung kleiner VC-Verwalter.
 

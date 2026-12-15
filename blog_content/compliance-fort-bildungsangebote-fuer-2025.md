@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/compliance-fort-bildungsangebote-fuer-2025"
 excerpt: ""
-crawled_at: "2026-12-14T17:09:45.193888"
+crawled_at: "2026-12-15T21:29:59.566496"
 ---
 
 # Compliance (Fort-)Bildungsangebote für 2025
@@ -43,9 +43,9 @@ Als Verpflichtete nach dem Geldwäschegesetz besteht für Sie und Ihre Mitarbeit
 
 ## Webinare:
 
-In diesem Webinar erfahren Makler, welche Pflichten nach dem Geldwäschegesetz heute schon für Sie gelten und wie sie sich auf ihre neuen Pflichten nach der EU-Anti-Geldwäsche-Verordnung ab dem 10. Juli 2027 vorbereiten.
-
 Ab dem 10.07.2027 gilt die AMLR. Für Kapitalverwaltungsgesellschaften bedeutet das klarere Governance, sauberes Investoren-KYC und feste Fristen bei langen Fondslaufzeiten. Das Webinar richtet sich an Geschäftsführung und Compliance Verantwortliche von KVGen.
+
+Ab dem 10. Juli 2027 gilt die EU-Geldwäscheverordnung unmittelbar. Dazu kommen neue Standards und Leitlinien der EU-Geldwäschebehörde AMLA, und ein deutsches Umsetzungsgesetz ist in Arbeit. Parallel ändern sich MaRisk, DORA und viele weitere Vorgaben. Wie behalten Compliance- und Rechtsabteilungen da den Überblick – und wer kümmert sich um was?
 
 Ihr Fonds steht, das Closing ist in Sicht, und die Geldwäscheprävention muss stehen, ohne dass Investoren wegen umständlichem KYC abspringen. Das Webinar richtet sich an Gründer:innen und Geschäftsführung kleiner VC-Verwalter.
 
