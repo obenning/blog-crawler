@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/aktuelle-fatf-listen-aenderungen-und-neuerungen-im-februar-2025"
 excerpt: ""
-crawled_at: "2026-12-15T21:29:55.813092"
+crawled_at: "2026-12-16T13:23:38.246861"
 ---
 
 # Aktuelle FATF-Listen: Änderungen und Neuerungen im Februar 2025

@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/geldaewsche-in-deutschland-oktober-2025"
 excerpt: ""
-crawled_at: "2026-12-15T21:29:03.874721"
+crawled_at: "2026-12-16T13:22:31.074262"
 ---
 
 # Geldwäsche in Deutschland: Ein Monat zeigt alle Facetten
