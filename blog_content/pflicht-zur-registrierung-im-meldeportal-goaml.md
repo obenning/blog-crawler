@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/pflicht-zur-registrierung-im-meldeportal-goaml"
 excerpt: ""
-crawled_at: "2026-12-16T13:24:53.247494"
+crawled_at: "2026-12-17T08:19:30.522492"
 ---
 
 # Übergangsregelungen: Pflicht zur Registrierung im Meldeportal goAML

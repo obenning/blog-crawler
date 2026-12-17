@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/geldwaeschepraevention-was-sich-im-herbst-2026-getan-hat-und-was-sie-jetzt-tun-sollten"
 excerpt: ""
-crawled_at: "2026-12-16T13:21:28.514496"
+crawled_at: "2026-12-17T08:16:35.260769"
 ---
 
 # Geldwäscheprävention: Was sich im Herbst 2026 getan hat – und was Sie jetzt tun sollten

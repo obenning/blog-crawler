@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/geldwaesche-ueber-den-co2-handel-interview"
 excerpt: ""
-crawled_at: "2026-12-16T13:22:53.738332"
+crawled_at: "2026-12-17T08:17:47.313280"
 ---
 
 # Geldwäsche über den CO2-Handel - Interview
