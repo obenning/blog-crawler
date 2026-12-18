@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/fiu-jahresbericht-es-gibt-sie-noch-die-guten-nachrichten-oder"
 excerpt: ""
-crawled_at: "2026-12-17T08:18:31.538220"
+crawled_at: "2026-12-18T07:59:42.425734"
 ---
 
 # FIU Jahresbericht 2023: Es gibt sie noch, die guten Nachrichten – oder?
@@ -84,6 +84,8 @@ Alle aktuellen Webinar-Angebote finden Sie hier: [Unsere Veranstaltungen](https:
 Ab dem 10.07.2027 gilt die AMLR. Für Kapitalverwaltungsgesellschaften bedeutet das klarere Governance, sauberes Investoren-KYC und feste Fristen bei langen Fondslaufzeiten. Das Webinar richtet sich an Geschäftsführung und Compliance Verantwortliche von KVGen.
 
 Ab dem 10. Juli 2027 gilt die EU-Geldwäscheverordnung unmittelbar. Dazu kommen neue Standards und Leitlinien der EU-Geldwäschebehörde AMLA, und ein deutsches Umsetzungsgesetz ist in Arbeit. Parallel ändern sich MaRisk, DORA und viele weitere Vorgaben. Wie behalten Compliance- und Rechtsabteilungen da den Überblick – und wer kümmert sich um was?
+
+Kerberos verbindet Software und Expert:innen, damit Kanzleien und Notariate ihre Geldwäschepflichten im Alltag erfüllen. Tsambikakis & Partner berät und verteidigt im Wirtschaftsstrafrecht, wenn es ernst wird. Gemeinsam zeigen wir beide Seiten: Prävention und Ernstfall.
 
 Ihr Fonds steht, das Closing ist in Sicht, und die Geldwäscheprävention muss stehen, ohne dass Investoren wegen umständlichem KYC abspringen. Das Webinar richtet sich an Gründer:innen und Geschäftsführung kleiner VC-Verwalter.
 

@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/immobilienmakler-und-geldwaesche-was-die-behoerde-heute-prueft-und-was-ab-juli-2027-gilt"
 excerpt: ""
-crawled_at: "2026-12-17T08:16:34.155433"
+crawled_at: "2026-12-18T07:57:46.868504"
 ---
 
 # Immobilienmakler und Geldwäsche: Was die Behörde heute prüft und was ab Juli 2027 gilt
