@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/best-practices-fuer-geldwaeschebeauftragte-im-finance-sektor"
 excerpt: ""
-crawled_at: "2026-12-18T07:59:01.639996"
+crawled_at: "2026-12-19T07:42:01.687315"
 ---
 
 # Best Practices für Geldwäschebeauftragte im Finance-Sektor
