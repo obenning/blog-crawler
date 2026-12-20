@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/know-your-customer-kyc-oder-was-passieren-kann-wenn-man-es-nicht-tut"
 excerpt: ""
-crawled_at: "2026-12-19T07:43:49.843729"
+crawled_at: "2026-12-20T07:53:44.246149"
 ---
 
 # Know Your Customer (KYC) – oder was passieren kann, wenn man es nicht tut

@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/neue-auslegungs-und-anwendungshinweise-der-bafin"
 excerpt: ""
-crawled_at: "2026-12-19T07:42:41.132053"
+crawled_at: "2026-12-20T07:52:34.769465"
 ---
 
 # Neue Auslegungs- und Anwendungshinweise der BaFin
