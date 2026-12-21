@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/geldwaesche-im-deutschen-immobiliensektor-bleibt-milliardenproblem"
 excerpt: ""
-crawled_at: "2026-12-20T07:51:56.711306"
+crawled_at: "2026-12-21T08:42:17.121726"
 ---
 
 # Geldwäsche im deutschen Immobiliensektor bleibt Milliardenproblem

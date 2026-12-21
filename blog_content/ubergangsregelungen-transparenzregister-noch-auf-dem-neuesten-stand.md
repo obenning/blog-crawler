@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/ubergangsregelungen-transparenzregister-noch-auf-dem-neuesten-stand"
 excerpt: ""
-crawled_at: "2026-12-20T07:53:25.867825"
+crawled_at: "2026-12-21T08:43:53.478311"
 ---
 
 # Übergangsregelungen: Transparenzregister – Noch auf dem neuesten Stand?
