@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/jahresrueckblick-und-jahresausblick-geldwaeschepraevention-2025-2027"
 excerpt: ""
-crawled_at: "2026-12-22T08:42:07.055573"
+crawled_at: "2026-12-23T08:37:05.515348"
 ---
 
 # Jahresrückblick und Jahresausblick - Geldwäscheprävention 2025-2027
