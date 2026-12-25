@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/wiederwiederkehrende-pflichten-zur-geldwaschepravention"
 excerpt: ""
-crawled_at: "2026-12-24T08:38:59.889475"
+crawled_at: "2026-12-25T08:53:16.769332"
 ---
 
 # Wiederkehrende Pflichten zur Geldwäscheprävention
