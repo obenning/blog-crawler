@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/folgen-des-ampel-aus-fuer-die-geldwaeschebekaempfung"
 excerpt: ""
-crawled_at: "2026-12-25T08:52:22.976613"
+crawled_at: "2026-12-26T08:30:10.800272"
 ---
 
 # Folgen des Ampel-Aus für die Geldwäschebekämpfung

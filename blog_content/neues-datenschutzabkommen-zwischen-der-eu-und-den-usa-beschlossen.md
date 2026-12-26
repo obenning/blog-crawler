@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/neues-datenschutzabkommen-zwischen-der-eu-und-den-usa-beschlossen"
 excerpt: ""
-crawled_at: "2026-12-25T08:53:30.248811"
+crawled_at: "2026-12-26T08:31:12.965973"
 ---
 
 # Neues Datenschutzabkommen zwischen der EU und den USA beschlossen
