@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/pressekonferenz-fiu-stellt-jahresbericht-2024-vor"
 excerpt: ""
-crawled_at: "2026-12-27T08:35:04.929753"
+crawled_at: "2026-12-28T09:37:44.423863"
 ---
 
 # Pressekonferenz: FIU stellt Jahresbericht 2024 vor
