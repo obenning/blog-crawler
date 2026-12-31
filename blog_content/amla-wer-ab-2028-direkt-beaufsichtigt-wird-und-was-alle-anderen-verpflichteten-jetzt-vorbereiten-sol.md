@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/amla-wer-ab-2028-direkt-beaufsichtigt-wird-und-was-alle-anderen-verpflichteten-jetzt-vorbereiten-sollten"
 excerpt: ""
-crawled_at: "2026-12-30T09:10:21.478673"
+crawled_at: "2026-12-31T09:09:54.195947"
 ---
 
 # AMLA: Wer ab 2028 direkt beaufsichtigt wird – und was alle anderen Verpflichteten jetzt vorbereiten sollten
