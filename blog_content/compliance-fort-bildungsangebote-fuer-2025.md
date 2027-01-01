@@ -4,7 +4,7 @@ author: ""
 date: ""
 url: "https://www.kerberos-compliance.com/wissen/blog/compliance-fort-bildungsangebote-fuer-2025"
 excerpt: ""
-crawled_at: "2026-12-31T09:11:37.501134"
+crawled_at: "2027-01-01T09:35:51.138150"
 ---
 
 # Compliance (Fort-)Bildungsangebote für 2025
